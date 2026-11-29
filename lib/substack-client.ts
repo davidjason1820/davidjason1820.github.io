@@ -3,39 +3,35 @@
 import { useEffect, useState } from "react";
 import type { SubstackPost } from "@/lib/substack";
 
-function tagText(item: Element, tag: string) {
-  return item.getElementsByTagName(tag)[0]?.textContent?.trim() ?? "";
-}
-
-function parseFeed(xml: string): SubstackPost[] {
-  const document = new DOMParser().parseFromString(xml, "application/xml");
-  if (document.querySelector("parsererror")) {
-    throw new Error("The Substack feed response was not valid XML.");
+function parsePosts(payload: unknown): SubstackPost[] {
+  if (!Array.isArray(payload)) {
+    throw new Error("The live Substack archive response was invalid.");
   }
 
-  const posts = Array.from(document.getElementsByTagName("item")).flatMap(
-    (item): SubstackPost[] => {
-      const href = tagText(item, "link");
-      const title = tagText(item, "title");
-      const publishedAt = tagText(item, "pubDate") || tagText(item, "dc:date");
-      const summary = tagText(item, "description").replace(/<[^>]*>/g, "").trim();
+  return payload.flatMap((candidate): SubstackPost[] => {
+    if (!candidate || typeof candidate !== "object") return [];
+    const item = candidate as Record<string, unknown>;
+    if (typeof item.href !== "string" || typeof item.title !== "string") return [];
 
-      try {
-        const url = new URL(href);
-        if (url.protocol !== "https:" || url.hostname !== "davidjason1820.substack.com") {
-          return [];
-        }
-        const slug = url.pathname.match(/^\/p\/([^/]+)/)?.[1];
-        if (!slug || !title) return [];
-
-        return [{ slug: `substack-${slug}`, title, publishedAt, summary, href }];
-      } catch {
+    try {
+      const url = new URL(item.href);
+      if (url.protocol !== "https:" || url.hostname !== "davidjason1820.substack.com") {
         return [];
       }
-    },
-  );
+      const slug = url.pathname.match(/^\/p\/([^/]+)\/?$/)?.[1];
+      if (!slug) return [];
 
-  return posts.sort(
+      return [{
+        slug: typeof item.slug === "string" ? item.slug : `substack-${slug}`,
+        title: item.title,
+        publishedAt: typeof item.publishedAt === "string" ? item.publishedAt : "",
+        summary: typeof item.summary === "string" ? item.summary : "",
+        href: `${url.origin}${url.pathname}`,
+      }];
+    } catch {
+      return [];
+    }
+  }).sort(
     (a, b) => (Date.parse(b.publishedAt) || 0) - (Date.parse(a.publishedAt) || 0),
   );
 }
@@ -50,12 +46,11 @@ export function useLiveSubstackPosts(initialPosts: SubstackPost[]) {
     const refresh = async () => {
       try {
         const response = await fetch("/.netlify/functions/substack-feed", {
-          headers: { Accept: "application/rss+xml, application/xml, text/xml" },
+          headers: { Accept: "application/json" },
           cache: "no-store",
         });
-        if (!response.ok) throw new Error("The live Substack feed is unavailable.");
-        const xml = await response.text();
-        const freshPosts = parseFeed(xml);
+        if (!response.ok) throw new Error("The live Substack archive is unavailable.");
+        const freshPosts = parsePosts(await response.json());
         if (active) setPosts(freshPosts);
       } catch {
         if (active && firstRefresh) setPosts([]);
