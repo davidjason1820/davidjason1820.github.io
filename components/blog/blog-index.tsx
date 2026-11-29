@@ -4,14 +4,10 @@ import { useMemo, useState } from "react";
 import { IconSearch } from "@tabler/icons-react";
 import { BlogPostLink } from "./blog-post-link";
 import { cn } from "@/lib/utils";
+import { useLiveSubstackPosts } from "@/lib/substack-client";
+import type { SubstackPost } from "@/lib/substack";
 
-export type BlogIndexPost = {
-  slug: string;
-  title: string;
-  publishedAt: string;
-  summary?: string;
-  href?: string;
-};
+export type BlogIndexPost = SubstackPost;
 
 type BlogIndexProps = {
   posts: BlogIndexPost[];
@@ -19,14 +15,15 @@ type BlogIndexProps = {
 
 export function BlogIndex({ posts }: BlogIndexProps) {
   const [query, setQuery] = useState("");
+  const livePosts = useLiveSubstackPosts(posts);
 
   const sorted = useMemo(
     () =>
-      [...posts].sort(
+      [...livePosts].sort(
         (a, b) =>
           (Date.parse(b.publishedAt) || 0) - (Date.parse(a.publishedAt) || 0),
       ),
-    [posts],
+    [livePosts],
   );
 
   const filtered = useMemo(() => {
@@ -63,7 +60,16 @@ export function BlogIndex({ posts }: BlogIndexProps) {
       <div>
         {!filtered.length ? (
           <p className="text-foreground/70 text-sm">
-            No posts match that filter.
+            No posts match that filter. Visit my{" "}
+            <a
+              href="https://davidjason1820.substack.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-4"
+            >
+              Substack
+            </a>
+            {" "}to browse the publication.
           </p>
         ) : (
           <ul className="flex flex-col gap-4">

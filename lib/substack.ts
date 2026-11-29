@@ -8,15 +8,6 @@ export type SubstackPost = {
   href: string;
 };
 
-const FEATURED_POST: SubstackPost = {
-  slug: "substack-shopify-account-guide",
-  title: "How to Get a Shopify Account for Free (and What It Really Costs After)",
-  publishedAt: "",
-  summary:
-    "A practical guide to opening a Shopify account, choosing a plan, understanding costs, and getting paid.",
-  href: "https://davidjason1820.substack.com/p/how-to-get-a-shopify-account-for",
-};
-
 function decodeXml(value: string) {
   return value
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
@@ -57,7 +48,7 @@ export async function getSubstackPosts(): Promise<SubstackPost[]> {
       headers: { Accept: "application/rss+xml, application/xml, text/xml" },
     });
 
-    if (!response.ok) return [FEATURED_POST];
+    if (!response.ok) return [];
     const xml = await response.text();
     const items = xml.match(/<item(?:\s[^>]*)?>[\s\S]*?<\/item>/gi) ?? [];
 
@@ -67,23 +58,14 @@ export async function getSubstackPosts(): Promise<SubstackPost[]> {
         const href = readTag(item, "link");
         const publishedAt = readTag(item, "pubDate") || readTag(item, "dc:date");
         const summary = readTag(item, "description").replace(/<[^>]+>/g, "");
+        const slug = href.match(/\/p\/([^/?#]+)/)?.[1] ?? `substack-${index}`;
 
-        return {
-          slug: `substack-${index}`,
-          title,
-          publishedAt,
-          summary,
-          href,
-        };
+        return { slug: `substack-${slug}`, title, publishedAt, summary, href };
       })
       .filter((post) => post.title && post.href);
 
-    if (!posts.some((post) => post.href === FEATURED_POST.href)) {
-      posts.push(FEATURED_POST);
-    }
-
     return sortByPublishedDate(posts);
   } catch {
-    return [FEATURED_POST];
+    return [];
   }
 }
