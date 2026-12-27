@@ -1,10 +1,14 @@
 const path = require("path");
 
 const isProjectPage = process.env.GITHUB_PAGES_PROJECT === "true";
+const assetBasePath = isProjectPage ? "/minimalist-portfolio-template" : "";
 
 module.exports = {
   output: "export",
-  ...(isProjectPage ? { basePath: "/minimalist-portfolio-template" } : {}),
+  ...(isProjectPage ? { basePath: assetBasePath } : {}),
+  env: {
+    NEXT_PUBLIC_ASSET_BASE_PATH: assetBasePath
+  },
   images: {
     unoptimized: true,
     remotePatterns: [
