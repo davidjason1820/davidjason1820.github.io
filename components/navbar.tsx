@@ -23,6 +23,7 @@ const links = [
 
 export const Navbar = () => {
   const pathname = usePathname();
+  const assetBasePath = process.env.NEXT_PUBLIC_ASSET_BASE_PATH ?? "";
 
   return (
     <nav className="mx-auto flex max-w-2xl flex-col items-start gap-4 px-4 pt-4 md:pt-8">
@@ -36,7 +37,7 @@ export const Navbar = () => {
           className="rounded-md bg-white shadow-md dark:bg-neutral-800"
         >
           <Image
-            src="/assets/brand/david-jason-logo.jpg"
+            src={`${assetBasePath}/assets/brand/david-jason-logo.jpg`}
             alt="Portrait of David Jason"
             width={40}
             height={40}
