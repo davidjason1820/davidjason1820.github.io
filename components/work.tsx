@@ -57,39 +57,40 @@ const workItems: WorkItem[] = [
   },
 ];
 
-export const Work = () => {
-  return (
-    <div>
-      <Subheading>What I do</Subheading>
-      <div className="mt-4 flex flex-col gap-6 md:gap-4">
-        {workItems.map((item) => {
-          const content = (
-            <>
-              <Box className={`mr-4 ${item.boxClassName}`}>{item.icon}</Box>
-              <p className="text-foreground font-medium">{item.title}</p>
-              <div className="hidden size-1 rounded-full bg-neutral-200 md:block"></div>
-              <p className="text-foreground/70">{item.description}</p>
-            </>
-          );
-          const className =
-            "flex flex-col items-start gap-1 md:flex-row md:items-center md:gap-2";
+export const Work = () => (
+  <div>
+    <Subheading>What I do</Subheading>
+    <div className="mt-4 flex flex-col gap-6 md:gap-4">
+      {workItems.map((item) => {
+        const content = (
+          <>
+            <Box className={item.boxClassName}>{item.icon}</Box>
+            <p className="text-foreground font-medium md:col-start-2">
+              {item.title}
+            </p>
+            <p className="text-foreground/70 col-start-2 md:col-start-3 md:row-start-1">
+              {item.description}
+            </p>
+          </>
+        );
+        const className =
+          "grid grid-cols-[40px_minmax(0,1fr)] items-center gap-x-2 gap-y-1 md:grid-cols-[40px_180px_minmax(0,1fr)]";
 
-          return item.href ? (
-            <Link
-              key={item.title}
-              href={item.href}
-              target="_blank"
-              className={className}
-            >
-              {content}
-            </Link>
-          ) : (
-            <div key={item.title} className={className}>
-              {content}
-            </div>
-          );
-        })}
-      </div>
+        return item.href ? (
+          <Link
+            key={item.title}
+            href={item.href}
+            target="_blank"
+            className={className}
+          >
+            {content}
+          </Link>
+        ) : (
+          <div key={item.title} className={className}>
+            {content}
+          </div>
+        );
+      })}
     </div>
-  );
-};
+  </div>
+);

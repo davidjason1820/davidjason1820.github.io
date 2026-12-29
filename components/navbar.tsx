@@ -1,4 +1,5 @@
 "use client";
+
 import React from "react";
 import Image from "next/image";
 import { motion } from "motion/react";
@@ -19,6 +20,7 @@ const links = [
   { title: "Inspiration", href: "/inspiration" },
   { title: "Blog", href: "/blog" },
   { title: "Free Audit", href: "/free-audit" },
+  { title: "Resources", href: "/resources" },
 ];
 
 export const Navbar = () => {
@@ -51,7 +53,7 @@ export const Navbar = () => {
           <span className="font-normal italic">Dynamic</span>
         </h1>
       </div>
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-2 md:gap-x-4">
         {links.map((link) => {
           const active = isActivePath(pathname, link.href);
           return (

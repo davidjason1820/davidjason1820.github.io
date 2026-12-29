@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 export const dynamic = "force-static";
 import { getAllFilesFrontMatter } from "@/lib/mdx";
 
-const SITE_URL = "https://davidjason.netlify.app";
+const SITE_URL = "https://davidjason1820.github.io";
 
 type BlogFrontMatter = {
   slug: string;
@@ -28,6 +28,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${SITE_URL}/free-audit`,
+    },
+    {
+      url: `${SITE_URL}/resources`,
     },
   ];
 

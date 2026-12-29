@@ -12,7 +12,7 @@ import { Settings } from "@/components/settings";
 const analyticsDomain = process.env.NEXT_PUBLIC_ANALYTICS_DOMAIN;
 const analyticsScriptUrl = process.env.NEXT_PUBLIC_ANALYTICS_SCRIPT_URL;
 
-const siteUrl = "https://davidjason.netlify.app";
+const siteUrl = "https://davidjason1820.github.io";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -20,12 +20,11 @@ export const metadata: Metadata = {
     default: "David Jason - Dynamic",
     template: "%s – David Jason",
   },
-  description:
-    "I help you put AI and digital tools to work in your business, and share what I build and learn.",
+  description: "I build practical AI automations for founders and small teams.",
   openGraph: {
     title: "David Jason - Dynamic",
     description:
-      "I help you put AI and digital tools to work in your business, and share what I build and learn.",
+      "I build practical AI automations for founders and small teams.",
     url: siteUrl,
     siteName: "David Jason",
     locale: "en_US",
@@ -35,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "David Jason - Dynamic",
     description:
-      "I help you put AI and digital tools to work in your business, and share what I build and learn.",
+      "I build practical AI automations for founders and small teams.",
   },
 };
 

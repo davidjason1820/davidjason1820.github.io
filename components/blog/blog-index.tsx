@@ -4,7 +4,6 @@ import { useMemo, useState } from "react";
 import { IconSearch } from "@tabler/icons-react";
 import { BlogPostLink } from "./blog-post-link";
 import { cn } from "@/lib/utils";
-import { useLiveSubstackPosts } from "@/lib/substack-client";
 import type { SubstackPost } from "@/lib/substack";
 
 export type BlogIndexPost = SubstackPost;
@@ -15,15 +14,14 @@ type BlogIndexProps = {
 
 export function BlogIndex({ posts }: BlogIndexProps) {
   const [query, setQuery] = useState("");
-  const livePosts = useLiveSubstackPosts(posts);
 
   const sorted = useMemo(
     () =>
-      [...livePosts].sort(
+      [...posts].sort(
         (a, b) =>
           (Date.parse(b.publishedAt) || 0) - (Date.parse(a.publishedAt) || 0),
       ),
-    [livePosts],
+    [posts],
   );
 
   const filtered = useMemo(() => {
@@ -68,8 +66,8 @@ export function BlogIndex({ posts }: BlogIndexProps) {
               className="underline underline-offset-4"
             >
               Substack
-            </a>
-            {" "}to browse the publication.
+            </a>{" "}
+            to browse the publication.
           </p>
         ) : (
           <ul className="flex flex-col gap-4">

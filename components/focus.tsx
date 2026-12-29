@@ -35,19 +35,21 @@ export const Focus = () => {
         "bg-linear-to-b from-fuchsia-400 to-fuchsia-600 ring-offset-fuchsia-500",
     },
   ];
+
   return (
     <section>
       <Subheading>What I focus on</Subheading>
       <div className="mt-4 flex flex-col gap-4">
         {focus.map((item) => (
-          <div key={item.title} className="flex flex-col">
-            <div className="flex flex-row items-center gap-2">
-              <Box className={item.boxClassName}>{item.skeleton}</Box>
-              <p className="text-foreground font-medium text-balance">
-                {item.title}
-              </p>
-            </div>
-            <p className="text-foreground/70 mt-2 text-sm">
+          <div
+            key={item.title}
+            className="grid grid-cols-[40px_minmax(0,1fr)] items-center gap-x-2 gap-y-1 md:grid-cols-[40px_180px_minmax(0,1fr)]"
+          >
+            <Box className={item.boxClassName}>{item.skeleton}</Box>
+            <p className="text-foreground font-medium text-balance md:col-start-2">
+              {item.title}
+            </p>
+            <p className="text-foreground/70 col-start-2 text-sm md:col-start-3 md:row-start-1">
               {item.description}
             </p>
           </div>

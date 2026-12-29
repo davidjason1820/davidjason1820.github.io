@@ -1,18 +1,13 @@
-"use client";
-
 import { LinkPreview } from "../link-preview";
 import { Subheading } from "../subheading";
 import { formatPostDate } from "@/lib/format-post-date";
 import type { SubstackPost } from "@/lib/substack";
-import { useLiveSubstackPosts } from "@/lib/substack-client";
 
 type BlogListProps = {
   posts: SubstackPost[];
 };
 
 export const BlogList = ({ posts }: BlogListProps) => {
-  const livePosts = useLiveSubstackPosts(posts);
-
   return (
     <section className="flex flex-col gap-4">
       <Subheading>Substack</Subheading>
@@ -23,10 +18,11 @@ export const BlogList = ({ posts }: BlogListProps) => {
           className="underline underline-offset-4"
         >
           Substack
-        </LinkPreview>.
+        </LinkPreview>
+        .
       </p>
-      {livePosts.length ? (
-        livePosts.slice(0, 3).map((post) => (
+      {posts.length ? (
+        posts.slice(0, 3).map((post) => (
           <a
             href={post.href}
             key={post.slug}

@@ -124,7 +124,7 @@
 - Helped me understand network marketing.
 - Robert Kiyosaki
 - Opened my eyes to the rat race.
-- Chris Willx
+- Chris Williamson
 - Inspired my self-improvement journey.
 - Dan Lok
 - Taught me sales and closing.
@@ -307,4 +307,3 @@
 - blog
 - Website heavily inspired by
 - Manu Arora
-

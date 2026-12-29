@@ -38,7 +38,8 @@ export const WorkWithMe = () => {
   const work: WorkItem[] = [
     {
       title: "Consultation",
-      description: "Talk about your workflow problem.",
+      description:
+        "We can talk through a repetitive process and identify a practical way to improve it.",
       type: "link",
       href: "https://calendly.com/davidjason1820/free-quotes",
       boxClassName:
@@ -49,7 +50,8 @@ export const WorkWithMe = () => {
     },
     {
       title: "Hire me and my team",
-      description: "Build something useful with me.",
+      description:
+        "I plan and build AI-powered workflows for lead follow-up, customer support, and routine operations.",
       type: "link",
       href: "mailto:davidjason1820@gmail.com?subject=Hire%20David%20and%20his%20team",
       boxClassName:
@@ -59,8 +61,9 @@ export const WorkWithMe = () => {
       ),
     },
     {
-      title: "Get a free audit",
-      description: "Get a free, practical review of your daily workflows.",
+      title: "Free workflow audit",
+      description:
+        "Send me a repetitive process or workflow you want to improve. I’ll review it and share practical automation opportunities and a sensible first step.",
       type: "copyEmail",
       email: "davidjason1820@gmail.com",
       boxClassName:
@@ -88,15 +91,16 @@ export const WorkWithMe = () => {
               <button
                 type="button"
                 onClick={() => handleCopyEmail(item.email)}
-                className="flex w-full cursor-pointer flex-col items-start gap-1 text-left md:flex-row md:items-center md:gap-2"
+                className="grid w-full cursor-pointer grid-cols-[40px_minmax(0,1fr)] items-center gap-x-2 gap-y-1 text-left md:grid-cols-[40px_180px_minmax(0,1fr)]"
                 key={item.title}
               >
                 <Box className={cn("", item.boxClassName)}>{item.skeleton}</Box>
-                <p className="text-foreground shrink-0 font-medium">
+                <p className="text-foreground shrink-0 font-medium md:col-start-2">
                   {item.title}
                 </p>
-                <div className="hidden size-1 rounded-full bg-neutral-200 md:block"></div>
-                <p className="text-foreground/70">{item.description}</p>
+                <p className="text-foreground/70 col-start-2 md:col-start-3 md:row-start-1">
+                  {item.description}
+                </p>
               </button>
             );
           }
@@ -105,15 +109,16 @@ export const WorkWithMe = () => {
             <Link
               href={item.href}
               target="_blank"
-              className="flex flex-col items-start gap-1 md:flex-row md:items-center md:gap-2"
+              className="grid grid-cols-[40px_minmax(0,1fr)] items-center gap-x-2 gap-y-1 md:grid-cols-[40px_180px_minmax(0,1fr)]"
               key={item.title}
             >
               <Box className={cn("", item.boxClassName)}>{item.skeleton}</Box>
-              <p className="text-foreground shrink-0 font-medium">
+              <p className="text-foreground shrink-0 font-medium md:col-start-2">
                 {item.title}
               </p>
-              <div className="hidden size-1 rounded-full bg-neutral-200 md:block"></div>
-              <p className="text-foreground/70">{item.description}</p>
+              <p className="text-foreground/70 col-start-2 md:col-start-3 md:row-start-1">
+                {item.description}
+              </p>
             </Link>
           );
         })}

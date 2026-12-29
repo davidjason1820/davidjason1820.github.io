@@ -263,14 +263,21 @@ export default async function InspirationPage() {
   );
   const featuredItems: InspirationItem[] = [
     {
+      title: "n8n",
+      description: "n8n was the first tool I used to build an automation.",
+      href: "https://learn.n8n.io/",
+      src: <N8nMark className="size-5 text-rose-500" />,
+    },
+    {
       title: "Canva",
-      description: "Where I made my first logo.",
+      description: "My first logo: Canva is where I made my first logo.",
       href: "https://www.canva.com/",
       src: siteIcon("canva.com", "Canva"),
     },
     {
       title: "Fiverr",
-      description: "Where I made my first $20 online.",
+      description:
+        "My first $20 online: Fiverr was where I earned my first $20 online.",
       href: "https://www.fiverr.com/",
       src: siteIcon("fiverr.com", "Fiverr"),
     },
@@ -312,7 +319,8 @@ export default async function InspirationPage() {
     },
     {
       title: "GetResponse",
-      description: "The first CRM platform I used.",
+      description:
+        "My first CRM: GetResponse was the first CRM platform I used.",
       href: "https://www.getresponse.com/",
       src: siteIcon("getresponse.com", "GetResponse"),
     },
@@ -398,15 +406,10 @@ export default async function InspirationPage() {
     },
     {
       title: "Antigravity",
-      description: "Helped me fall in love with AI-assisted building.",
+      description:
+        "AI-assisted building: Antigravity helped me fall in love with building with AI.",
       href: "https://antigravity.google/",
       src: siteIcon("antigravity.google", "Antigravity"),
-    },
-    {
-      title: "n8n",
-      description: "The first tool I used to build an automation.",
-      href: "https://learn.n8n.io/",
-      src: <N8nMark className="size-5 text-rose-500" />,
     },
   ];
   const displayedItems = featuredItems;

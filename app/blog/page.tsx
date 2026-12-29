@@ -8,8 +8,7 @@ import { LinkPreview } from "@/components/link-preview";
 
 export const metadata: Metadata = {
   title: "Blog - David Jason",
-  description:
-    "AI, automation, business, and lessons I’m learning along the way.",
+  description: "AI, automation, and lessons I’m learning along the way.",
   alternates: {
     canonical: "/blog",
   },
@@ -36,20 +35,7 @@ export default async function BlogPage() {
           .
         </p>
 
-        {posts.length ? (
-          <BlogIndex posts={posts} />
-        ) : (
-          <p className="text-foreground/70 mt-6 text-sm">
-            Read my Shopify guide on{" "}
-            <LinkPreview
-              url="https://davidjason1820.substack.com/"
-              className="underline underline-offset-4"
-            >
-              Substack
-            </LinkPreview>
-            , then follow along as I explore AI and digital work.
-          </p>
-        )}
+        {posts.length ? <BlogIndex posts={posts} /> : null}
       </Container>
       <Container>
         <DottedSeparator className="my-8" />

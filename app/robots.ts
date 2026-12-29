@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export const dynamic = "force-static";
 
-const SITE_URL = "https://davidjason.netlify.app";
+const SITE_URL = "https://davidjason1820.github.io";
 
 export default function robots(): MetadataRoute.Robots {
   return {
