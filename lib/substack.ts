@@ -1,6 +1,5 @@
 const SUBSTACK_FEED_URL = "https://davidjason1820.substack.com/feed?max=100";
-const SUBSTACK_ARCHIVE_API_URL =
-  "https://davidjason1820.substack.com/api/v1/archive";
+const RSS_TO_JSON_URL = "https://api.rss2json.com/v1/api.json";
 const SUBSTACK_USER_AGENT = "Mozilla/5.0 MinimalistPortfolioSubstackFeed/1.0";
 
 export type SubstackPost = {
@@ -44,98 +43,55 @@ function sortByPublishedDate(posts: SubstackPost[]) {
   });
 }
 
-function archivePostToSubstackPost(value: unknown): SubstackPost | null {
-  if (!value || typeof value !== "object") return null;
-  const post = value as Record<string, unknown>;
-  const href =
-    typeof post.canonical_url === "string"
-      ? post.canonical_url
-      : typeof post.url === "string"
-        ? post.url
-        : "";
-  const title = typeof post.title === "string" ? post.title : "";
-  const publishedAt =
-    typeof post.post_date === "string"
-      ? post.post_date
-      : typeof post.postDate === "string"
-        ? post.postDate
-        : "";
-  const summary =
-    typeof post.search_engine_description === "string"
-      ? post.search_engine_description
-      : typeof post.description === "string"
-        ? post.description
-        : typeof post.subtitle === "string"
-          ? post.subtitle
-          : "";
+function toSubstackPost(
+  href: unknown,
+  title: unknown,
+  publishedAt: unknown,
+  summary: unknown,
+): SubstackPost | null {
+  if (typeof href !== "string" || typeof title !== "string" || !title.trim()) {
+    return null;
+  }
 
-  if (!title || !href) return null;
-  const slug = href.match(/\/p\/([^/?#]+)/)?.[1];
-  if (!slug) return null;
-  const parsedHref = new URL(href);
+  let url: URL;
+  try {
+    url = new URL(href);
+  } catch {
+    return null;
+  }
+
   if (
-    parsedHref.protocol !== "https:" ||
-    parsedHref.hostname !== "davidjason1820.substack.com"
+    url.protocol !== "https:" ||
+    url.hostname !== "davidjason1820.substack.com"
   ) {
     return null;
   }
 
+  const slug = url.pathname.match(/^\/p\/([^/]+)\/?$/)?.[1];
+  if (!slug) return null;
+
+  const summaryText = typeof summary === "string" ? summary : "";
   return {
     slug: `substack-${slug}`,
     title: decodeXml(title),
-    publishedAt,
-    summary: decodeXml(summary.replace(/<[^>]+>/g, "")),
-    href,
+    publishedAt: typeof publishedAt === "string" ? publishedAt : "",
+    summary: decodeXml(summaryText.replace(/<[^>]+>/g, "")),
+    href: `${url.origin}/p/${slug}`,
   };
 }
 
-async function getSubstackArchivePosts(): Promise<SubstackPost[]> {
-  const posts: SubstackPost[] = [];
-  const seenCursors = new Set<string>();
-  let cursor = "";
-
-  for (let page = 0; page < 100; page += 1) {
-    const url = new URL(SUBSTACK_ARCHIVE_API_URL);
-    url.searchParams.set("sort", "new");
-    url.searchParams.set("search", "");
-    url.searchParams.set("limit", "12");
-    if (cursor) url.searchParams.set("cursor", cursor);
-
-    const response = await fetch(url, {
-      headers: {
-        Accept: "application/json",
-        "User-Agent": SUBSTACK_USER_AGENT,
-      },
-      signal: AbortSignal.timeout(8000),
-      next: { revalidate: 3600 },
-    });
-    if (!response.ok) {
-      throw new Error(`Substack archive returned HTTP ${response.status}.`);
-    }
-
-    const data: unknown = await response.json();
-    if (!data || typeof data !== "object") {
-      throw new Error("Substack archive returned an invalid response.");
-    }
-    const payload = data as Record<string, unknown>;
-    const pagePosts = Array.isArray(payload.posts) ? payload.posts : [];
-    for (const post of pagePosts) {
-      const parsed = archivePostToSubstackPost(post);
-      if (parsed) posts.push(parsed);
-    }
-
-    const nextCursor =
-      typeof payload.nextCursor === "string" ? payload.nextCursor : "";
-    if (!nextCursor || seenCursors.has(nextCursor)) break;
-    seenCursors.add(nextCursor);
-    cursor = nextCursor;
-  }
-
-  return posts;
+function rssItemToSubstackPost(value: unknown): SubstackPost | null {
+  if (!value || typeof value !== "object") return null;
+  const item = value as Record<string, unknown>;
+  return toSubstackPost(item.link, item.title, item.pubDate, item.description);
 }
 
 export async function getSubstackPosts(): Promise<SubstackPost[]> {
-  const [rssResult, archiveResult] = await Promise.allSettled([
+  const converterUrl = new URL(RSS_TO_JSON_URL);
+  converterUrl.searchParams.set("rss_url", SUBSTACK_FEED_URL);
+  converterUrl.searchParams.set("count", "100");
+
+  const [rssResult, convertedResult] = await Promise.allSettled([
     fetch(SUBSTACK_FEED_URL, {
       next: { revalidate: 3600 },
       // Substack's public feed rejects some non-browser default user agents.
@@ -145,7 +101,14 @@ export async function getSubstackPosts(): Promise<SubstackPost[]> {
         "User-Agent": SUBSTACK_USER_AGENT,
       },
     }),
-    getSubstackArchivePosts(),
+    fetch(converterUrl, {
+      headers: {
+        Accept: "application/json",
+        "User-Agent": SUBSTACK_USER_AGENT,
+      },
+      signal: AbortSignal.timeout(15000),
+      next: { revalidate: 3600 },
+    }),
   ]);
   const posts = new Map<string, SubstackPost>();
 
@@ -154,20 +117,13 @@ export async function getSubstackPosts(): Promise<SubstackPost[]> {
     const items = xml.match(/<item(?:\s[^>]*)?>[\s\S]*?<\/item>/gi) ?? [];
     console.info(`Loaded ${items.length} posts from the Substack RSS feed.`);
     for (const [index, item] of items.entries()) {
-      const title = readTag(item, "title");
-      const href = readTag(item, "link");
-      const publishedAt = readTag(item, "pubDate") || readTag(item, "dc:date");
-      const summary = readTag(item, "description").replace(/<[^>]+>/g, "");
-      const slug = href.match(/\/p\/([^/?#]+)/)?.[1] ?? `substack-${index}`;
-      if (title && href) {
-        posts.set(href, {
-          slug: `substack-${slug}`,
-          title,
-          publishedAt,
-          summary,
-          href,
-        });
-      }
+      const post = toSubstackPost(
+        readTag(item, "link"),
+        readTag(item, "title"),
+        readTag(item, "pubDate") || readTag(item, "dc:date"),
+        readTag(item, "description"),
+      );
+      if (post) posts.set(post.href, post);
     }
   } else if (rssResult.status === "fulfilled") {
     console.error(`Substack RSS feed returned HTTP ${rssResult.value.status}.`);
@@ -175,10 +131,42 @@ export async function getSubstackPosts(): Promise<SubstackPost[]> {
     console.error("Could not load the Substack RSS feed.", rssResult.reason);
   }
 
-  if (archiveResult.status === "fulfilled") {
-    for (const post of archiveResult.value) posts.set(post.href, post);
+  if (convertedResult.status === "fulfilled" && convertedResult.value.ok) {
+    try {
+      const data: unknown = await convertedResult.value.json();
+      if (!data || typeof data !== "object") {
+        throw new Error("RSS conversion fallback returned invalid JSON.");
+      }
+
+      const payload = data as Record<string, unknown>;
+      if (payload.status !== "ok") {
+        throw new Error(
+          typeof payload.message === "string"
+            ? payload.message
+            : "RSS conversion fallback reported an error.",
+        );
+      }
+
+      const items = Array.isArray(payload.items) ? payload.items : [];
+      for (const item of items) {
+        const post = rssItemToSubstackPost(item);
+        if (post) posts.set(post.href, post);
+      }
+      console.info(
+        `Loaded ${items.length} items from the RSS conversion fallback.`,
+      );
+    } catch (error) {
+      console.error("Could not parse the RSS conversion fallback.", error);
+    }
+  } else if (convertedResult.status === "fulfilled") {
+    console.error(
+      `RSS conversion fallback returned HTTP ${convertedResult.value.status}.`,
+    );
   } else {
-    console.error("Could not load the Substack archive.", archiveResult.reason);
+    console.error(
+      "Could not load the RSS conversion fallback.",
+      convertedResult.reason,
+    );
   }
 
   return sortByPublishedDate([...posts.values()]);
