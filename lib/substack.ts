@@ -1,6 +1,7 @@
-const SUBSTACK_FEED_URL = "https://davidjason1820.substack.com/feed";
+const SUBSTACK_FEED_URL = "https://davidjason1820.substack.com/feed?max=100";
 const SUBSTACK_ARCHIVE_API_URL =
   "https://davidjason1820.substack.com/api/v1/archive";
+const SUBSTACK_USER_AGENT = "Mozilla/5.0 MinimalistPortfolioSubstackFeed/1.0";
 
 export type SubstackPost = {
   slug: string;
@@ -101,7 +102,10 @@ async function getSubstackArchivePosts(): Promise<SubstackPost[]> {
     if (cursor) url.searchParams.set("cursor", cursor);
 
     const response = await fetch(url, {
-      headers: { Accept: "application/json" },
+      headers: {
+        Accept: "application/json",
+        "User-Agent": SUBSTACK_USER_AGENT,
+      },
       signal: AbortSignal.timeout(8000),
       next: { revalidate: 3600 },
     });
@@ -134,8 +138,12 @@ export async function getSubstackPosts(): Promise<SubstackPost[]> {
   const [rssResult, archiveResult] = await Promise.allSettled([
     fetch(SUBSTACK_FEED_URL, {
       next: { revalidate: 3600 },
-      headers: { Accept: "application/rss+xml, application/xml, text/xml" },
+      // Substack's public feed rejects some non-browser default user agents.
       signal: AbortSignal.timeout(8000),
+      headers: {
+        Accept: "application/rss+xml, application/xml, text/xml",
+        "User-Agent": SUBSTACK_USER_AGENT,
+      },
     }),
     getSubstackArchivePosts(),
   ]);
@@ -144,6 +152,7 @@ export async function getSubstackPosts(): Promise<SubstackPost[]> {
   if (rssResult.status === "fulfilled" && rssResult.value.ok) {
     const xml = await rssResult.value.text();
     const items = xml.match(/<item(?:\s[^>]*)?>[\s\S]*?<\/item>/gi) ?? [];
+    console.info(`Loaded ${items.length} posts from the Substack RSS feed.`);
     for (const [index, item] of items.entries()) {
       const title = readTag(item, "title");
       const href = readTag(item, "link");
@@ -160,7 +169,9 @@ export async function getSubstackPosts(): Promise<SubstackPost[]> {
         });
       }
     }
-  } else if (rssResult.status === "rejected") {
+  } else if (rssResult.status === "fulfilled") {
+    console.error(`Substack RSS feed returned HTTP ${rssResult.value.status}.`);
+  } else {
     console.error("Could not load the Substack RSS feed.", rssResult.reason);
   }
 
