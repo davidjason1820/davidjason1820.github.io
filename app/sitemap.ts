@@ -27,7 +27,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       url: `${SITE_URL}/inspiration`,
     },
     {
-      url: `${SITE_URL}/sponsor`,
+      url: `${SITE_URL}/free-audit`,
     },
   ];
 

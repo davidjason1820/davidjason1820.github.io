@@ -38,7 +38,7 @@ export const WorkWithMe = () => {
   const work: WorkItem[] = [
     {
       title: "Consultation",
-      description: "Talk about your digital challenge.",
+      description: "Talk about your workflow problem.",
       type: "link",
       href: "https://calendly.com/davidjason1820/free-quotes",
       boxClassName:
@@ -60,7 +60,7 @@ export const WorkWithMe = () => {
     },
     {
       title: "Get a free audit",
-      description: "Get a free, practical review of your digital presence.",
+      description: "Get a free, practical review of your daily workflows.",
       type: "copyEmail",
       email: "davidjason1820@gmail.com",
       boxClassName:
@@ -118,6 +118,16 @@ export const WorkWithMe = () => {
           );
         })}
       </div>
+      <p className="text-foreground/70 mt-6 text-sm">
+        Have a workflow you want to improve?{" "}
+        <Link
+          href="mailto:davidjason1820@gmail.com"
+          className="underline underline-offset-4"
+        >
+          Get in touch
+        </Link>{" "}
+        and tell me how it works today.
+      </p>
     </section>
   );
 };

@@ -6,9 +6,9 @@ import { AiCodeMark, AutomationMark, StoreMark } from "./icons/custom";
 export const Focus = () => {
   const focus = [
     {
-      title: "Websites and digital experiences",
+      title: "Lead intake and follow-up",
       description:
-        "I look at how clearly your website explains your offer and guides visitors to the next step.",
+        "I look for manual copying, slow replies, and missed follow-ups.",
       skeleton: (
         <StoreMark className="size-4 text-white drop-shadow-xl drop-shadow-black/40" />
       ),
@@ -16,9 +16,9 @@ export const Focus = () => {
         "bg-linear-to-b from-lime-400 to-lime-600 ring-offset-lime-500",
     },
     {
-      title: "AI and useful workflows",
+      title: "Support and operations",
       description:
-        "I look for practical ways AI and automation could save time in your everyday work.",
+        "I look for repeat questions and handoffs AI can handle, with human checks.",
       skeleton: (
         <AiCodeMark className="size-4 text-white drop-shadow-xl drop-shadow-black/40" />
       ),
@@ -26,9 +26,8 @@ export const Focus = () => {
         "bg-linear-to-b from-rose-400 to-rose-600 ring-offset-rose-500",
     },
     {
-      title: "Clear next steps for growth",
-      description:
-        "I point out a few useful improvements you can prioritize and act on.",
+      title: "A practical first step",
+      description: "I suggest a small workflow to test and what it may need.",
       skeleton: (
         <AutomationMark className="size-4 text-white drop-shadow-xl drop-shadow-black/40" />
       ),

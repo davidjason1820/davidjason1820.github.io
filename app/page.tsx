@@ -11,7 +11,7 @@ import { getSubstackPosts } from "@/lib/substack";
 export const metadata: Metadata = {
   title: "David Jason",
   description:
-    "I help you put AI and digital tools to work in your business, and share what I build and learn.",
+    "I help you put AI and automation to work in your business, and share what I build and learn on X.",
   alternates: {
     canonical: "/",
   },

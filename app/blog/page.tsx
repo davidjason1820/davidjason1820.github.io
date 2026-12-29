@@ -9,7 +9,7 @@ import { LinkPreview } from "@/components/link-preview";
 export const metadata: Metadata = {
   title: "Blog - David Jason",
   description:
-    "AI, digital work, business, and lessons I’m learning along the way.",
+    "AI, automation, business, and lessons I’m learning along the way.",
   alternates: {
     canonical: "/blog",
   },
@@ -22,11 +22,11 @@ export default async function BlogPage() {
     <section>
       <Container className="min-h-screen">
         <Subheading className="mt-4">
-          AI, digital work & what I’m learning
+          AI, automation & what I’m learning
         </Subheading>
         <p className="text-foreground pt-4 text-base">
-          I write about AI, digital work, business, and lessons I’m learning
-          along the way on{" "}
+          I write about AI, automation, business, and lessons I’m learning along
+          the way on{" "}
           <LinkPreview
             url="https://davidjason1820.substack.com/"
             className="underline underline-offset-4"

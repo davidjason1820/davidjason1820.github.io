@@ -227,6 +227,74 @@ export function WordPressMark(props: IconProps) {
   );
 }
 
+export function ChatGPTMark(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path
+        fill="currentColor"
+        d="M12 2.5a4.5 4.5 0 0 1 4.1 2.7 4.5 4.5 0 0 1 4.2 6.8 4.5 4.5 0 0 1-1.4 7.7 4.5 4.5 0 0 1-7.1 2.4 4.5 4.5 0 0 1-7.8-4.5 4.5 4.5 0 0 1-1.1-7.8A4.5 4.5 0 0 1 12 2.5Zm0 2a2.5 2.5 0 0 0-2.2 1.3l4.6 2.6 1.6-.9A2.5 2.5 0 0 0 12 4.5Zm-4.7 2.4a2.5 2.5 0 0 0-2.2 4.3l4.6-2.6V6.8a2.5 2.5 0 0 0-2.4.1Zm9.8 1.4-4.6 2.6v1.8l1.6.9 4.2-2.4a2.5 2.5 0 0 0-1.2-2.9Zm-9.4 4.3-1.6.9a2.5 2.5 0 0 0 1.1 4.2l4.6-2.6v-1.8l-1.6-.9-2.5 1.4v-1.2Zm6.8 2.6-4.6 2.6a2.5 2.5 0 0 0 4.5-.3v-2.3Zm2-1.2v2.3a2.5 2.5 0 0 0 1.1-4.2l-1.1.6v1.3Z"
+      />
+    </svg>
+  );
+}
+
+export function OpenAIApiMark(props: IconProps) {
+  return <ChatGPTMark {...props} />;
+}
+
+export function MakeMark(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path
+        d="M5 7.2 11.7 12 5 16.8m7-9.6 6.9 4.8-6.9 4.8"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <circle cx="5" cy="7.2" r="2" fill="currentColor" />
+      <circle cx="5" cy="16.8" r="2" fill="currentColor" />
+      <circle cx="19" cy="12" r="2" fill="currentColor" />
+    </svg>
+  );
+}
+
+export function ZapierMark(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path
+        fill="currentColor"
+        d="M13.6 2 5.2 13.1h5.3L9.4 22l9.4-12h-5.5l.3-8Z"
+      />
+    </svg>
+  );
+}
+
+export function AntigravityMark(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path
+        d="M4 17.5c2.4-6.2 5.1-9.3 8-9.3s5.6 3.1 8 9.3M6.5 6.5c3.2 2.1 8 2.1 11 0M6.5 17.5c3.2-2.1 8-2.1 11 0"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+      />
+      <circle cx="12" cy="12" r="2.2" fill="currentColor" />
+    </svg>
+  );
+}
+
+export function GitHubMark(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path
+        fill="currentColor"
+        d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.3.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1.8 2.2 3.4 1.6.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.3.7.9.7 1.8v2.9c0 .3.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"
+      />
+    </svg>
+  );
+}
+
 export function N8nMark(props: IconProps) {
   return (
     <svg {...base} {...props}>

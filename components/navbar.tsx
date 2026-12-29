@@ -18,7 +18,7 @@ const links = [
   { title: "Tweets", href: "/tweets" },
   { title: "Inspiration", href: "/inspiration" },
   { title: "Blog", href: "/blog" },
-  { title: "Free Audit", href: "/sponsor" },
+  { title: "Free Audit", href: "/free-audit" },
 ];
 
 export const Navbar = () => {
@@ -51,7 +51,7 @@ export const Navbar = () => {
           <span className="font-normal italic">Dynamic</span>
         </h1>
       </div>
-      <div className="flex items-center gap-4">
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
         {links.map((link) => {
           const active = isActivePath(pathname, link.href);
           return (
@@ -69,9 +69,7 @@ export const Navbar = () => {
               <DottedUnderline
                 className={cn(
                   "mask-x-from-90% transition-opacity duration-300",
-                  active
-                    ? "opacity-100"
-                    : "opacity-0 group-hover:opacity-100",
+                  active ? "opacity-100" : "opacity-0 group-hover:opacity-100",
                 )}
               />
             </Link>

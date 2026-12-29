@@ -9,9 +9,9 @@ import { Subheading } from "@/components/subheading";
 export const metadata: Metadata = {
   title: "Free Audit - David Jason",
   description:
-    "Get a free, practical review of your digital presence from David Jason.",
+    "Want your workflow to run better? Get a free 3-point review, delivered within 24 hours.",
   alternates: {
-    canonical: "/sponsor",
+    canonical: "/free-audit",
   },
 };
 
@@ -21,15 +21,15 @@ export default function FreeAuditPage() {
       <Container className="min-h-screen">
         <Subheading className="mt-4">Free Audit</Subheading>
         <div className="text-foreground pt-4 text-base">
-          Want your website to work harder? Get a free 3-point review, delivered
+          Want your workflow to run better? Get a free 3-point review, delivered
           within 24 hours.
         </div>
         <div className="text-foreground pt-4 text-base">
-          I’ll review your website and point out what may be confusing visitors
-          or costing you opportunities. Send the link—no call or fee required.
+          I’ll review your process and point out what may be slowing you down or
+          costing you time. Send the details—no call or fee required.
         </div>
         <div className="text-foreground pt-4 text-base">
-          Send your website link to{" "}
+          Send your workflow to{" "}
           <CopyEmailInline email="davidjason1820@gmail.com">
             davidjason1820@gmail.com
           </CopyEmailInline>

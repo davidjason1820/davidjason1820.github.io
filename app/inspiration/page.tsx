@@ -1,18 +1,27 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import Container from "@/components/container";
 import { Box } from "@/components/box";
 import { PosthogIcon } from "@/components/icons/general";
 import { LinkPreview } from "@/components/link-preview";
 import { DottedSeparator } from "@/components/separator";
 import Link from "next/link";
+import { N8nMark } from "@/components/icons/custom";
 
 export const metadata: Metadata = {
   title: "Inspiration - David Jason",
   description:
-    "People, products, and websites that inspire my design engineering taste.",
+    "People, tools, and firsts that shape how I think, build, and grow.",
   alternates: {
     canonical: "/inspiration",
   },
+};
+
+type InspirationItem = {
+  title: string;
+  description: string;
+  href?: string;
+  src: ReactNode;
 };
 
 export default async function InspirationPage() {
@@ -252,7 +261,7 @@ export default async function InspirationPage() {
       className="size-full object-contain"
     />
   );
-  const featuredItems = [
+  const featuredItems: InspirationItem[] = [
     {
       title: "Canva",
       description: "Where I made my first logo.",
@@ -344,13 +353,13 @@ export default async function InspirationPage() {
       ),
     },
     {
-      title: "Chris Willx",
+      title: "Chris Williamson",
       description: "Inspired me to invest in personal growth.",
       href: "https://www.youtube.com/@ChrisWillx",
       src: (
         <img
           src="https://unavatar.io/youtube/ChrisWillx"
-          alt="Chris Willx"
+          alt="Chris Williamson"
           className="size-full"
         />
       ),
@@ -393,37 +402,56 @@ export default async function InspirationPage() {
       href: "https://antigravity.google/",
       src: siteIcon("antigravity.google", "Antigravity"),
     },
+    {
+      title: "n8n",
+      description: "The first tool I used to build an automation.",
+      href: "https://learn.n8n.io/",
+      src: <N8nMark className="size-5 text-rose-500" />,
+    },
   ];
   const displayedItems = featuredItems;
   return (
     <>
       <Container className="min-h-screen">
         <p className="text-foreground pt-4 text-base">
-          People, products, and ideas that shape how I think, build, and grow.
+          People, tools, and firsts that shape how I think, build, and grow.
         </p>
         <p className="text-foreground pt-4 text-base">
-          I’ll keep adding to this list as I find new inspiration.
+          It runs from my first logo to my first n8n automation.
         </p>
         <div className="mt-8 flex flex-col gap-4">
-          {displayedItems.map((item, index) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              target="_blank"
-              className="group flex items-center gap-2"
-            >
-              <div className="mr-2 flex size-12 shrink-0 items-center justify-center overflow-hidden rounded-md bg-linear-to-b from-neutral-50 to-neutral-100 shadow-sm ring-1 shadow-black/10 ring-black/10 md:size-8">
-                {item.src}
+          {displayedItems.map((item) => {
+            const content = (
+              <>
+                <div className="mr-2 flex size-12 shrink-0 items-center justify-center overflow-hidden rounded-md bg-linear-to-b from-neutral-50 to-neutral-100 shadow-sm ring-1 shadow-black/10 ring-black/10 md:size-8">
+                  {item.src}
+                </div>
+                <div className="flex flex-col items-start gap-2 md:flex-row md:items-center">
+                  <p className="text-foreground font-medium">{item.title}</p>
+                  <div className="hidden size-1 rounded-full bg-neutral-200 md:block"></div>
+                  <p className="text-foreground/70 group-hover:text-primary text-balance transition-transform duration-300 group-hover:translate-x-1">
+                    {item.description}
+                  </p>
+                </div>
+              </>
+            );
+            const className = "group flex items-center gap-2";
+
+            return item.href ? (
+              <Link
+                key={item.title}
+                href={item.href}
+                target="_blank"
+                className={className}
+              >
+                {content}
+              </Link>
+            ) : (
+              <div key={item.title} className={className}>
+                {content}
               </div>
-              <div className="flex flex-col items-start gap-2 md:flex-row md:items-center">
-                <p className="text-foreground font-medium">{item.title}</p>
-                <div className="hidden size-1 rounded-full bg-neutral-200 md:block"></div>
-                <p className="text-foreground/70 group-hover:text-primary text-balance transition-transform duration-300 group-hover:translate-x-1">
-                  {item.description}
-                </p>
-              </div>
-            </Link>
-          ))}
+            );
+          })}
         </div>
       </Container>
       <Container>

@@ -5,13 +5,13 @@ export const Header = () => {
   return (
     <div>
       <div className="text-foreground pt-4 text-base">
-        I help you put AI and digital tools to work in your business, and share
+        I help you put AI and automation to work in your business, and share
         what I build and learn on{" "}
         <LinkPreview url="https://x.com/davidjason1820">X</LinkPreview>.
       </div>
       <div className="text-foreground pt-4 text-base">
-        I write about AI, digital work, and simple ways to build better online
-        experiences on{" "}
+        I write about AI, automation, and simple ways to make repetitive work
+        easier on{" "}
         <LinkPreview url="https://davidjason1820.substack.com/">
           Substack
         </LinkPreview>
