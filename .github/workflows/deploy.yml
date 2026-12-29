@@ -17,8 +17,6 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    env:
-      GITHUB_PAGES_PROJECT: "true"
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
