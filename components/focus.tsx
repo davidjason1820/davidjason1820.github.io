@@ -6,7 +6,7 @@ import { AiCodeMark, AutomationMark, StoreMark } from "./icons/custom";
 export const Focus = () => {
   const focus = [
     {
-      title: "Lead intake and follow-up",
+      title: "Leads and follow-up",
       description:
         "I look for manual copying, slow replies, and missed follow-ups.",
       skeleton: (
@@ -18,7 +18,7 @@ export const Focus = () => {
     {
       title: "Support and operations",
       description:
-        "I look for repeat questions and handoffs AI can handle, with human checks.",
+        "I look for repeat questions AI can answer, and people check the replies.",
       skeleton: (
         <AiCodeMark className="size-4 text-white drop-shadow-xl drop-shadow-black/40" />
       ),
