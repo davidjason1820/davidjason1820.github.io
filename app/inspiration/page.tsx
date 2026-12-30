@@ -404,8 +404,7 @@ export default async function InspirationPage() {
     },
     {
       title: "Antigravity",
-      description:
-        "AI-assisted building: Antigravity helped me fall in love with building with AI.",
+      description: "Antigravity helped me fall in love with building with AI.",
       href: "https://antigravity.google/",
       src: siteIcon("antigravity.google", "Antigravity"),
     },
