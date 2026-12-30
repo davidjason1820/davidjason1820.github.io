@@ -1,0 +1,1164 @@
+1:"$Sreact.fragment"
+2:I[32161,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js"],"Settings"]
+3:I[63780,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js"],"Navbar"]
+4:I[96923,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js"],"default"]
+5:I[39756,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"default"]
+6:I[37457,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"default"]
+7:I[76841,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js"],"Footer"]
+9:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+c:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"ViewportBoundary"]
+e:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"MetadataBoundary"]
+10:I[68027,[],"default"]
+:HL["/_next/static/chunks/61d9c4497fb6045c.css","style"]
+:HL["/_next/static/media/Geist_Variable-s.p.92592eb2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"P":null,"b":"BfAUklJHneKRHjcX7M6Cc","c":["","blog","ace-the-javascript-interview",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","ace-the-javascript-interview","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/61d9c4497fb6045c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/e04df60e78805e60.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/7720c7646902e7e0.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/6d2f6d95d8ce8e56.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/f484f9227cb89bbe.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"geistsans_d5a4f12f-module__Ur3q_a__variable font-sans antialiased","suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-display bg-theme-bg","children":[["$","$L2",null,{}],["$","$L3",null,{}],["$","main",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}],["$","$L7",null,{}],null]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L8",[["$","script","script-0",{"src":"/_next/static/chunks/4a89dbe40e72eed5.js","async":true,"nonce":"$undefined"}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],{},null,false,false]},null,false,false]},null,false,false]},null,false,false],["$","$1","h",{"children":[null,["$","$Lc",null,{"children":"$Ld"}],["$","div",null,{"hidden":true,"children":["$","$Le",null,{"children":["$","$a",null,{"name":"Next.Metadata","children":"$Lf"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],false]],"m":"$undefined","G":["$10",[]],"S":true}
+11:I[19404,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js","/_next/static/chunks/4a89dbe40e72eed5.js"],"default"]
+12:Tdfdb,"use strict";
+const {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];
+const {useMDXComponents: _provideComponents} = arguments[0];
+function _createMdxContent(props) {
+  const _components = {
+    a: "a",
+    blockquote: "blockquote",
+    code: "code",
+    h2: "h2",
+    h3: "h3",
+    li: "li",
+    ol: "ol",
+    p: "p",
+    pre: "pre",
+    strong: "strong",
+    ul: "ul",
+    ..._provideComponents(),
+    ...props.components
+  }, {Divider, HighlightBox, Image, StepCheck, StepLargeCustom} = _components;
+  if (!Divider) _missingMdxReference("Divider", true);
+  if (!HighlightBox) _missingMdxReference("HighlightBox", true);
+  if (!Image) _missingMdxReference("Image", true);
+  if (!StepCheck) _missingMdxReference("StepCheck", true);
+  if (!StepLargeCustom) _missingMdxReference("StepLargeCustom", true);
+  return _jsxs(_Fragment, {
+    children: [_jsx(Image, {
+      src: "/static/images/crack-the-javascript-interview/banner.png"
+    }), "\n", _jsxs(_components.p, {
+      children: ["Recently, There is a lot of demand of Javascript developers out there. If you're familiar with ", _jsx(_components.code, {
+        children: "React"
+      }), " and ", _jsx(_components.code, {
+        children: "Angular"
+      }), " then that will be a plus for you. But if you fail to answer the basics of JavaScript, you will have a tough time clearing the Tech Interview rounds of the companies for which you're appearing."]
+    }), "\n", _jsx(_components.p, {
+      children: "I've compiled down all the popular concepts and questions related to a Javascript Interview. No matter at what level of understanding you're currently at, this will help you out."
+    }), "\n", _jsx(_components.h2, {
+      children: "Table of Contents"
+    }), "\n", _jsxs(_components.ol, {
+      children: ["\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#array-methods",
+          children: "Array Methods"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#var-let-const",
+          children: "Var, Let, Const"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#hoisting",
+          children: "Hoisting"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#double-vs-triple",
+          children: "== vs ==="
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#this-keyword",
+          children: "this keyword"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#call-apply-bind",
+          children: "call(), apply() and bind()"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#local-storage-session-storage",
+          children: "Local Storage / Session Storage"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#timers-setTimeout-setInterval",
+          children: "Timers - setTimeout(), setInterval()"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#polyfills",
+          children: "Polyfills"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#event-loop-the-right-way",
+          children: "Event Loop (The Right Way)"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#promises",
+          children: "Promises"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#async-await",
+          children: "Async / Await"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#closures",
+          children: "Closures"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#prototypes",
+          children: "Prototypes"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#debouncing",
+          children: "Debouncing"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#babel-and-webpack",
+          children: "Babel and Webpack: Coming Soon"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.a, {
+          href: "/blog/ace-the-javascript-interview#server-side-rendering",
+          children: "Server Side Rendering: Coming Soon"
+        })
+      }), "\n"]
+    }), "\n", _jsx("div", {
+      id: "array-methods",
+      children: _jsx(StepLargeCustom, {
+        number: "1",
+        title: "Array Methods"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "Questions around array methods revolve around different array functions that are being used on a day to day basis."
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: ["\n", _jsx(HighlightBox, {
+          children: "map()"
+        }), "\n"]
+      }), "\n", _jsxs(_components.li, {
+        children: ["\n", _jsx(HighlightBox, {
+          children: "filter()"
+        }), "\n"]
+      }), "\n", _jsxs(_components.li, {
+        children: ["\n", _jsx(HighlightBox, {
+          children: "reduce()"
+        }), "\n"]
+      }), "\n", _jsxs(_components.li, {
+        children: ["\n", _jsx(HighlightBox, {
+          children: "forEach()"
+        }), "\n"]
+      }), "\n", _jsxs(_components.li, {
+        children: ["\n", _jsx(HighlightBox, {
+          children: "find()"
+        }), "\n"]
+      }), "\n"]
+    }), "\n", _jsx(_components.h3, {
+      children: "map()"
+    }), "\n", _jsx(_components.p, {
+      children: "map() iterates over an array and returns a new array based on the condition provided."
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "Example:"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "The following iterates over an array of numbers and returns a new\narray - in which every number is multiplied by 2."
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "const myArray = [1, 2, 3, 4, 5];\nconst newArray = myArray.map((arrayElement) => arrayElement * 2);\nconsole.log(newArray); // [2, 4, 6, 8, 10]\n"
+      })
+    }), "\n", _jsx(_components.h3, {
+      children: "filter()"
+    }), "\n", _jsx(_components.p, {
+      children: "Filter does exactly what it says, filters out the elements from an array. Based on the condition, one can filter out the elements from an array."
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "Example:"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "The following iterates over an array of numbers and filters the array\nin such a way that if the number is greater than 4, only then it is kept. Results\nare stored in a new array."
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let myArray = [1, 2, 3, 4, 5];\nlet newArray = myArray.filter((arrayElement) => arrayElement > 4);\nconsole.log(newArray); // [5]\n"
+      })
+    }), "\n", _jsx(_components.h3, {
+      children: "reduce()"
+    }), "\n", _jsx(_components.p, {
+      children: "reduce() is a powerful method which can be used to reduce the values of array to one single element. Values get accumulated over each iteration and at the end, we are left with a single value / element."
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "Example:"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "Sum all the numbers of the array numbers = [1, 2, 3] and return the result"
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "with reduce()"
+      })
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let numbers = [1, 2, 3, 4];\nlet sum = numbers.reduce((accumulator, current) => accumulator + current);\n\nconsole.log(sum); // 10\n"
+      })
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "without reduce()"
+      })
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let numbers = [1, 2, 3, 4];\nlet sum = 0;\nfor (let i = 0; i < numbers.length; i++) {\n  sum += numbers[i];\n}\n\nconsole.log(sum); // 10\n"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "It reduced 3 steps for calculating the sum to just 1 step."
+    }), "\n", _jsx(_components.h3, {
+      children: "forEach()"
+    }), "\n", _jsx(_components.p, {
+      children: "This is the simplest to understand method. It simply iterates over the array and performs whichever condition is specified."
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "Example:"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "Iterate over the numbers = [1, 2, 3, 4] array and check if it is even or odd."
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let numbers = [1, 2, 3, 4];\n\nnumbers.forEach((number) =>\n  number % 2 === 0 ? console.log(\"even\") : console.log(\"odd\")\n);\n"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["Note: ", _jsx(_components.code, {
+        children: "forEach()"
+      }), " doesn't return a new array."]
+    }), "\n", _jsx(_components.h3, {
+      children: "find()"
+    }), "\n", _jsxs(_components.p, {
+      children: ["find() method takes in a callback function which checks the condition while iterating over every element of the array and returns the ", _jsx(_components.code, {
+        children: "first"
+      }), " match."]
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "Example:"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "Check the age of the person in the ages array. ages = [12, 32, 42, 22, 13], if the\nage is greater than 18 then accept the first match, otherwise return."
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let ages = [12, 32, 42, 22, 13];\n\nconst checkAge = (age) => {\n  return age > 18;\n};\n\nlet result = ages.find(checkAge);\nconsole.log(result); // 32\n"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["Note: The difference between ", _jsx(_components.code, {
+        children: "indexOf"
+      }), " and ", _jsx(_components.code, {
+        children: "find()"
+      }), " is that ", _jsx(_components.code, {
+        children: "find()"
+      }), " returns the element, while ", _jsx(_components.code, {
+        children: "indexOf"
+      }), " returns the index at which the element is present."]
+    }), "\n", _jsx(_components.h2, {
+      children: "Difference Between map() and forEach()"
+    }), "\n", _jsx(StepCheck, {
+      title: "Method chaining can be done in map() but not in forEach()"
+    }), "\n", _jsx(StepCheck, {
+      title: "map() returns a new Array, forEach() doesn't return a new array"
+    }), "\n", _jsx(StepCheck, {
+      title: "both of the methods don't mutate the original array"
+    }), "\n", _jsx(Divider, {}), "\n", _jsx("div", {
+      id: "var-let-const",
+      children: _jsx(StepLargeCustom, {
+        number: "2",
+        title: "Var, Let and Const"
+      })
+    }), "\n", _jsx(_components.h3, {
+      children: _jsx(HighlightBox, {
+        children: "var"
+      })
+    }), "\n", _jsx(StepCheck, {
+      title: "var is globally and functionally scoped - meaning it is accessible throughout your script or within a function"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "var text = \"Hey bruh!\";\n\nfunction newFunction() {\n  var textNew = \"hello\";\n}\nconsole.log(textNew); // error: textNew is not defined\n"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["Here, error is generated ", _jsx(_components.code, {
+        children: "textNew"
+      }), " is not defined because ", _jsx(_components.code, {
+        children: "textNew"
+      }), " is declared within a function, and it is not accessible outside the function scope. While ", _jsx(_components.code, {
+        children: "text"
+      }), " can be accessed outside because it is declared outside."]
+    }), "\n", _jsx(StepCheck, {
+      title: "var variables can be re-declared and re updated. It can be declared without initialization"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "var text = \"hey bruh\";\nvar text = \"Helloooooooo!\";\n\nvar text; // valid\n"
+      })
+    }), "\n", _jsx(_components.h3, {
+      children: _jsx(HighlightBox, {
+        children: "let"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "let"
+      }), " is now the preferred way of declaring and initializing variables in JavaScript."]
+    }), "\n", _jsx(StepCheck, {
+      title: "let is block scoped. A block is a chunk of code covered by {}. Variables defined by let are only accessible within a block of code."
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let text = \"Hi Manu!\";\n\nlet length = 10;\n\nif (length > 5) {\n  let welcome = \"Hi Manu, welcome to block scope\";\n  console.log(welcome);\n}\n\nconsole.log(welcome); // Error\n"
+      })
+    }), "\n", _jsx(StepCheck, {
+      title: "let can be updated, but it cannot be re-declared within the same scope"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let text = \"Hi Manu!\";\n\ntext = \"Please redeclare me!\"; // error: text has already been declared\n"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["But here is a catch, ", _jsx(HighlightBox, {
+        children: "If the variable is defined in different scopes, there will be no error."
+      })]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let text = \"Hi Manu\";\nif (true) {\n  let text = \"Hello Paaji!\";\n  console.log(text); // \"Hello Paaji!\"\n}\nconsole.log(text); // \"Hi Manu\"\n"
+      })
+    }), "\n", _jsx(_components.h3, {
+      children: _jsx(HighlightBox, {
+        children: "const"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["Variables declared with ", _jsx(_components.code, {
+        children: "const"
+      }), " maintain a constant value. They share some similarities with ", _jsx(_components.code, {
+        children: "let"
+      }), "."]
+    }), "\n", _jsx(StepCheck, {
+      title: "const declarations are block scoped, just like let. They can be accessed within a block only."
+    }), "\n", _jsx(StepCheck, {
+      title: "const declarations cannot be updated or re-declared"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "const text = \"Hi\";\ntext = \"say bye\"; // error: Assignment to constant variable.\n"
+      })
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "const text = \"Hi\";\nconst text = \"say bye\"; // error: text has already been declared\n"
+      })
+    }), "\n", _jsx(StepCheck, {
+      title: "const declarations must be initialized at the time of declaration"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "const text; // error\n"
+      })
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "Note:"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "The interviewer might ask the difference between the three. Other\npopular questions revolving around var let and const cover Hoisting, which is discussed\nbelow."
+    }), "\n", _jsx(Divider, {}), "\n", _jsx("div", {
+      id: "hoisting",
+      children: _jsx(StepLargeCustom, {
+        number: "3",
+        title: "Hoisting"
+      })
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "Hoisting is a mechanism of JavaScript where variables and function declarations\nare moved to the top of their scope before code execution."
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["No matter where the function and variables are declared, they are moved at ", _jsx(HighlightBox, {
+        children: "the top of their scope"
+      })]
+    }), "\n", _jsx(_components.p, {
+      children: "whether their scope is global or local."
+    }), "\n", _jsx(StepCheck, {
+      title: "var is hoisted at the top of the scope and initialized with undefined"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "console.log(counter); // undefined var counter = 1;\n"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "Here, undefined will be printed, no error will be shown."
+    }), "\n", _jsx(StepCheck, {
+      title: "let is hoisted at the top of the scope and is not initialized at all."
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "console.log(counter);\nlet counter = 1; // Reference error - counter is not initialized.\n"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["Here, ", _jsx(_components.code, {
+        children: "Reference error"
+      }), " will be thrown because the ", _jsx(_components.code, {
+        children: "counter"
+      }), " variable is not initialized."]
+    }), "\n", _jsx(StepCheck, {
+      title: "Functions hoisting - Hoisted at the top"
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "Example: Before hoisting"
+      })
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let result = add(x, y);\nconsole.log(result);\n\nfunction add(a, b) {\n  return a + b;\n}\n"
+      })
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "Example: After hoisting"
+      })
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "function add(a, b) {\n  return a + b;\n}\n\nlet x = 20,\n  y = 10;\n\nlet result = add(x, y);\nconsole.log(result);\n"
+      })
+    }), "\n", _jsx(Divider, {}), "\n", _jsx("div", {
+      id: "double-vs-triple",
+      children: _jsx(StepLargeCustom, {
+        number: "4",
+        title: "== vs ==="
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["In simple terms, ", _jsx(_components.code, {
+        children: "=="
+      }), " doesn't check the type while ", _jsx(_components.code, {
+        children: "==="
+      }), " checks the type before comparing."]
+    }), "\n", _jsx(HighlightBox, {
+      children: "Example: =="
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let number = 1;\nlet str = \"1\";\n\nconsole.log(number == str); // true\n"
+      })
+    }), "\n", _jsx(HighlightBox, {
+      children: "Example: ==="
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let number = 1;\nlet str = \"1\";\n\nconsole.log(number === str); // false\n"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["In more precise terms: ", _jsx(HighlightBox, {
+        children: "== converts both the values to the same type and then compares"
+      })]
+    }), "\n", _jsxs(_components.p, {
+      children: ["where as ", _jsx(HighlightBox, {
+        children: "=== strictly checks for equality, which is, same type and content."
+      })]
+    }), "\n", _jsx(Divider, {}), "\n", _jsx("div", {
+      id: "this-keyword",
+      children: _jsx(StepLargeCustom, {
+        number: "5",
+        title: "this Keyword"
+      })
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsxs(_components.p, {
+        children: ["The ", _jsx(_components.code, {
+          children: "this"
+        }), " keyword references the object of which the function is a property of.\nIn simple words, the ", _jsx(_components.code, {
+          children: "this"
+        }), " keyword references the object that is currently calling\nthe function"]
+      }), "\n"]
+    }), "\n", _jsx(HighlightBox, {
+      children: "Example:"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let car = {\n  brand: \"BMW\",\n  getBrand: function () {\n    return this.brand;\n  },\n};\n\nconsole.log(car.getBrand()); // BMW\n"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["Here, the output is ", _jsx(_components.code, {
+        children: "BMW"
+      }), " because the method ", _jsx(_components.code, {
+        children: "getBrand()"
+      }), " is called where ", _jsx(_components.code, {
+        children: "this.brand"
+      }), " is being returned. Now, ", _jsx(_components.code, {
+        children: "this"
+      }), " refers to the object car; and hence, ", _jsx(_components.code, {
+        children: "this.brand"
+      }), " refers to ", _jsx(_components.code, {
+        children: "car.brand"
+      }), " and ", _jsx(_components.code, {
+        children: "BMW"
+      }), " is returned."]
+    }), "\n", _jsx(Divider, {}), "\n", _jsx("div", {
+      id: "call-apply-bind",
+      children: _jsx(StepLargeCustom, {
+        number: "6",
+        title: "call(), apply() and bind()"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["In JavaScript, we have various ways for binding ", _jsx(_components.code, {
+        children: "this"
+      }), " to a function."]
+    }), "\n", _jsxs(_components.ol, {
+      children: ["\n", _jsxs(_components.li, {
+        children: ["\n", _jsx(HighlightBox, {
+          children: _jsx("strong", {
+            children: "Default Binding"
+          })
+        }), "\n"]
+      }), "\n"]
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "this"
+        }), " points to global scope."]
+      }), "\n"]
+    }), "\n", _jsxs(_components.ol, {
+      start: "2",
+      children: ["\n", _jsxs(_components.li, {
+        children: ["\n", _jsx(HighlightBox, {
+          children: _jsx("strong", {
+            children: "Implicitly"
+          })
+        }), "\n"]
+      }), "\n"]
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsx(_components.li, {
+        children: "using dot notation"
+      }), "\n"]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "function fun() {\n  console.log(this);\n}\n\nconst obj = {\n  counter: 1,\n  fun: fun,\n};\n\nobj.fun();\n// {counter: 1, fun: ƒ}. that is: obj\n"
+      })
+    }), "\n", _jsxs(_components.ol, {
+      start: "3",
+      children: ["\n", _jsxs(_components.li, {
+        children: ["\n", _jsx(HighlightBox, {
+          children: _jsx("strong", {
+            children: "Explicitly"
+          })
+        }), "\n"]
+      }), "\n"]
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: ["Force a function to use an object at their ", _jsx(_components.code, {
+          children: "this"
+        }), " place. Here,\nWe have three options: ", _jsx(_components.code, {
+          children: "call()"
+        }), ", ", _jsx(_components.code, {
+          children: "apply()"
+        }), ", and ", _jsx(_components.code, {
+          children: "bind()"
+        })]
+      }), "\n"]
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "call():"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "Pass in the required object as the first parameter during function call, The actual\nparameters are passed after the object, one after the other"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "function fun(param1, param2) {\n  console.log(this);\n}\n\nconst obj = {\n  counter: 1,\n};\n\nconst param1 = 1,\n  param2 = 2;\nfun.call(obj, param1, param2); // {counter: 1} - the obj is binded with fun() method\n"
+      })
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "apply(): "
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["Pretty much same as ", _jsx(_components.code, {
+        children: "call()"
+      }), ", only difference is that parameters are passed as an\narray."]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "function fun(param1, param2) {\n  console.log(this);\n}\n\nconst obj = {\n  counter: 1,\n};\n\nconst param1 = 1,\n  param2 = 2;\nfun.apply(obj, [param1, param2]); // {counter: 1} - the obj is binded with fun() method\n"
+      })
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "bind():"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["A new function is created where we explicitly bind the ", _jsx(_components.code, {
+        children: "this"
+      }), " which is fixed. Also\nknown as bound functions."]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "function fun() {\n  console.log(this);\n}\n\nconst obj = {\n  counter: 1,\n};\n\nconst boundFunction = fun.bind(obj);\nboundFunction(); // {counter: 1}\n"
+      })
+    }), "\n", _jsx(Divider, {}), "\n", _jsx("div", {
+      id: "local-storage-session-storage",
+      children: _jsx(StepLargeCustom, {
+        number: "7",
+        title: "Local Storage and Session Storage"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["Both mechanisms are used to ", _jsx(HighlightBox, {
+        children: "persist data"
+      })]
+    }), "\n", _jsx(_components.p, {
+      children: "in the browser\nlevel."
+    }), "\n", _jsx(_components.h3, {
+      children: "Local Storage"
+    }), "\n", _jsx(StepCheck, {
+      title: "Data is not lost even after the browser is closed, or even after the OS is rebooted."
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "localStorage.setItem(\"name\", \"Manu\"); // set an item\nlocalStorage.getItem(\"name\"); // retrieve the data\nlocalStorage.removeItem(\"key\"); // remove data\n"
+      })
+    }), "\n", _jsx(_components.h3, {
+      children: "Session Storage"
+    }), "\n", _jsx(StepCheck, {
+      title: "Data is persisted over a session. i.e. Data will be lost if the browser is closed"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "sessionStorage.user = {\n  name: \"Manu\",\n};\n"
+      })
+    }), "\n", _jsx(Divider, {}), "\n", _jsx("div", {
+      id: "timers-setTimeout-setInterval",
+      children: _jsx(StepLargeCustom, {
+        number: "8",
+        title: "Timers - setTimeout() and setInterval()"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "The concepts are simple - Questions around these topics are tricky."
+    }), "\n", _jsx(_components.h3, {
+      children: "setTimeout()"
+    }), "\n", _jsx(_components.p, {
+      children: "The method calls a function after a specified duration of time has passed."
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "setTimeout(function () {\n  console.log(\"Manu\");\n}, 2000);\n"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "Here, \"Manu\" is logged after 2 seconds."
+    }), "\n", _jsx(_components.h3, {
+      children: "setInterval()"
+    }), "\n", _jsx(_components.p, {
+      children: "This method calls a function over and over again within a specific interval of time."
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "setInterval(function () {\n  console.log(\"Manu\");\n}, 2000);\n"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["Here, \"Manu\" is printed every 2 seconds.\n", _jsx(_components.code, {
+        children: "clearInterval()"
+      }), " is used to stop the setInterval() method."]
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "Output Based Questions on Timers: "
+      })
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "console.log(\"1\");\nsetTimeout(() => {\n  console.log(\"2\");\n}, 0);\nconsole.log(\"3\");\n\n//Answer:  \"1\" \"3\" \"2\"\n"
+      })
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "// interviewer: what will the following code output?\nconst arr = [10, 12, 15, 21];\nfor (var i = 0; i < arr.length; i++) {\n  setTimeout(function () {\n    console.log(\"Index: \" + i + \", element: \" + arr[i]);\n  }, 3000);\n}\n\n// Output: '4 undefined' Printed 4 times.\n"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "In the above question:"
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsx(_components.li, {
+        children: "Loop is executed and initial conditions are checked."
+      }), "\n", _jsx(_components.li, {
+        children: "setTimeout() is not called -> defered to call stack(more on event loop later)"
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "i"
+        }), " value is incremented and keeps on iterating."]
+      }), "\n", _jsxs(_components.li, {
+        children: ["Loop breaks, ", _jsx(_components.code, {
+          children: "i"
+        }), " = 4 and finally setTimeout() function is executed."]
+      }), "\n", _jsxs(_components.li, {
+        children: ["Since ", _jsx(_components.code, {
+          children: "i"
+        }), " = 4, Index: 4 is printed and since ", _jsx(_components.code, {
+          children: "arr[4]"
+        }), " does not exist, ", _jsx(_components.code, {
+          children: "undefined"
+        }), " is printed."]
+      }), "\n", _jsx(_components.li, {
+        children: "This executes for 4 times since the setTimeout() was called 4 times."
+      }), "\n"]
+    }), "\n", _jsx(Divider, {}), "\n", _jsx("div", {
+      id: "polyfills",
+      children: _jsx(StepLargeCustom, {
+        number: "9",
+        title: "Polyfills"
+      })
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "A polyfill is a piece of code (usually JavaScript on the Web) used to provide modern\nfunctionality on older browsers that do not natively support it."
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["For Example, The interviewer might ask you to implement your own ", _jsx(_components.code, {
+        children: "text-shadow"
+      }), " from scratch property or some property which is not supported by old browsers."]
+    }), "\n", _jsx(_components.p, {
+      children: "Most commonly asked function implementations are: map(), forEach(), filter(), reduce(), bind()"
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "Implementing forEach() from scratch"
+      })
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "Array.prototype.myForEach = function (callback) {\n  // callback here is the callback function\n  // which actual .forEach() function accepts\n  for (var i = 0; i < this.length; i++) {\n    callback(this[i], i, this); // currentValue, index, array\n  }\n};\n\nlet arr = [\"Moosetape\", \"BDFU\", \"Godzilla\"];\narr.myForEach((item) => console.log(item));\n"
+      })
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "Implementing map() from scratch"
+      })
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "Array.prototype.myMap = function (callback) {\n  var arr = []; // since, we need to return an array\n  for (var i = 0; i < this.length; i++) {\n    arr.push(callback(this[i], i, this)); // pushing currentValue, index, array\n  }\n  return arr; // finally returning the array\n};\n\nlet arr = [\"Moosetape\", \"BDFU\", \"Godzilla\"];\nconst result = arr.myMap((item) => console.log(item));\n"
+      })
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "Implementing filter() from scratch"
+      })
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "Array.prototype.myFilter = function (callback, context) {\n  arr = [];\n  for (var i = 0; i < this.length; i++) {\n    if (callback.call(context, this[i], i, this)) {\n      arr.push(this[i]);\n    }\n  }\n  return arr;\n};\n\nlet arr = [\n  { name: \"Moosetape\", songs: 20 },\n  { name: \"BDFU\", songs: 7 },\n  { name: \"Godzilla\", songs: 11 },\n];\narr.myFilter(function (album) {\n  return arr.songs > 11; // providing the context here\n});\n"
+      })
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "Implementing reduce() from scratch"
+      })
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "Array.prototype.myReduce = function (callback, initialValue) {\n  var accumulator = initialValue === undefined ? undefined : initialValue;\n\n  for (var i = 0; i < this.length; i++) {\n    if (accumulator !== undefined) {\n      accumulator = callback.call(undefined, accumulator, this[i], i, this);\n    } else {\n      accumulator = this[i];\n    }\n  }\n  return accumulator;\n};\n\nlet arr = [\"Moosetape\", \"BDFU\", \"Godzilla\"];\n\nlet results = arr.myReduce(function (a, b) {\n  return a + \" \" + b;\n}, \"Tape - \");\n\nconsole.log(results);\n"
+      })
+    }), "\n", _jsx(HighlightBox, {
+      children: _jsx("strong", {
+        children: "Implementing bind() from scratch"
+      })
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let name = {\n  first: \"Sidhu\",\n  last: \"Moosewala\",\n};\nlet display = function () {\n  console.log(`${this.first} ${this.last}`);\n};\n\nFunction.prototype.myBind = function (...args) {\n  // this -> display\n  let obj = this;\n  return function () {\n    obj.call(args[0]);\n  };\n};\n\nlet displayMe = display.myBind(name);\n\ndisplayMe(); // Sidhu Moosewala\n"
+      })
+    }), "\n", _jsx(Divider, {}), "\n", _jsx("div", {
+      id: "event-loop-the-right-way",
+      children: _jsx(StepLargeCustom, {
+        number: "10",
+        title: "Event Loop"
+      })
+    }), "\n", _jsx(Image, {
+      src: "/static/images/crack-the-javascript-interview/event-loop.gif"
+    }), "\n", _jsx(_components.p, {
+      children: "This is a big one. 🥺"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "The event loop's job is to look at the stack and look at the task queue. If the stack is empty, it takes the first thing on the queue and pushed it on to the stack."
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "Now what does this even mean? Let's have a look."
+    }), "\n", _jsxs(_components.p, {
+      children: ["Javascript is a ", _jsx(HighlightBox, {
+        children: "Single-Threaded non-blocking asynchronous concurrent language."
+      })]
+    }), "\n", _jsx(_components.p, {
+      children: "Which means it only has one call stack, one memory area."
+    }), "\n", _jsx(_components.p, {
+      children: "What makes JavaScript special is the addition things that the browser provides (Web APIs, Callback Queues and the event loop). But Natively, JavaScript just has 2 things, i.e. Heaps and Call Stack."
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsx(_components.li, {
+        children: "Call Stack: A data Structure where function calls get stacked"
+      }), "\n", _jsx(_components.li, {
+        children: "Heap: A Memory area from where the memory is allocated to processes."
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["Now, We need to make sure the code that we are writing is ", _jsx("strong", {
+        children: "non-blocking"
+      }), ". Non-blocking essentially means that the code is not stopping the components to wait or render for some other request."]
+    }), "\n", _jsx(HighlightBox, {
+      children: "Example: "
+    }), "\n", _jsx(_components.p, {
+      children: "Consider this piece of code:"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "function third(a, b) {\n  return a + b;\n}\n\nfunction second(n) {\n  return third(n, n);\n}\n\nfunction first() {\n  var element = second(7);\n  console.log(element);\n}\n\nfirst();\n"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "Iterating over the Code:"
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "main()"
+        }), " function is called natively by Javascript, it gets pushed on to the call stack."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "main()"
+        }), " calls ", _jsx(_components.code, {
+          children: "first()"
+        }), " method, ", _jsx(_components.code, {
+          children: "first()"
+        }), " method gets pushed onto the call stack."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "first()"
+        }), " function calls the ", _jsx(_components.code, {
+          children: "second()"
+        }), " function, ", _jsx(_components.code, {
+          children: "second()"
+        }), " function gets onto the call stack."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "second()"
+        }), " function calls the ", _jsx(_components.code, {
+          children: "third()"
+        }), " function, ", _jsx(_components.code, {
+          children: "third()"
+        }), " function gets onto the call stack."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "third()"
+        }), " function executes and returns ", _jsx(_components.code, {
+          children: "a + b"
+        }), ". After that, it gets popped off the stack."]
+      }), "\n", _jsx(_components.li, {
+        children: "Similarly, everything gets popped off the stack."
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "This stacking and removing from the stack can be blocked by some bad code that we write, or for that matter, some time consuming API calls can slow down the process (async code). To cater that, we have web APIs. Let's take an example."
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "console.log(\"Event Loop\");\nsetTimeout(function () {\n  console.log(\"is awesome\");\n}, 1000);\nconsole.log(\"but sometimes confusing\");\n\n/* output: \nEvent Loop \nbut sometimes confusing \nis awesome.\n*/\n"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "Now why is that? Let's understand."
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "main()"
+        }), " is called, gets onto the call stack."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "main()"
+        }), " calls ", _jsx(_components.code, {
+          children: "console.log()"
+        }), " method, it gets on top of the stack."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "console.log()"
+        }), " gets executed, it gets removed from the top of the stack. We move on to the next line. -> 'Event Loop' is printed."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "setTimeout()"
+        }), " is called. Since setTimeout() is an ", _jsx(_components.code, {
+          children: "asynchronous"
+        }), " piece of code, it gets removed from the stack and get into the Web APIs module. In Web APIs module, the timer for ", _jsx(_components.code, {
+          children: "setTimeout()"
+        }), " runs. When the timer for ", _jsx(_components.code, {
+          children: "setTimeout()"
+        }), " is over, the ", _jsx(_components.code, {
+          children: "Callback"
+        }), " function of the setTimeout() gets into the ", _jsx(_components.code, {
+          children: "Callback Queue"
+        }), "."]
+      }), "\n", _jsx(_components.li, {
+        children: "While this is happening, The call stack is empty and it keeps on executing the lines."
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "console.log()"
+        }), " is pushed onto the stack and executed. -> 'But Sometimes Confusing' is printed"]
+      }), "\n", _jsx(_components.li, {
+        children: "Now since the execution is done completely and the function block is finished. Event loop checks the stack."
+      }), "\n", _jsxs(_components.li, {
+        children: ["If the stack is empty, event loop picks the first available function from the ", _jsx(_components.code, {
+          children: "Callback Queue"
+        }), " and pushed it into the stack."]
+      }), "\n", _jsxs(_components.li, {
+        children: ["Here, ", _jsx(_components.code, {
+          children: "Callback"
+        }), " for ", _jsx(_components.code, {
+          children: "setTimeout()"
+        }), " gets pushed onto the stack i.e. ", _jsx(_components.code, {
+          children: "console.log()"
+        }), ". -> 'is awesome' is printed."]
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "Event loop's task is to essentially check the stack, if it is empty, put the callback queue's function on the stack and repeat this entire process."
+    }), "\n", _jsxs(_components.p, {
+      children: ["Event loop in itself is another article, For more information, ", _jsx(_components.a, {
+        href: "https://www.youtube.com/watch?v=8aGhZQkoFbQ&t=1609s",
+        children: "watch this video full of swag"
+      })]
+    }), "\n", _jsx(Divider, {}), "\n", _jsx("div", {
+      id: "promises",
+      children: _jsx(StepLargeCustom, {
+        number: "11",
+        title: "Promises"
+      })
+    }), "\n", _jsx(Image, {
+      src: "/static/images/crack-the-javascript-interview/promises.png"
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "A promise is an object that may produce a single value some time in the future: either a resolved value, or a reason that it’s not resolved (e.g., a network error occurred)."
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "States of a promise:"
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: ["fulfilled - When the promise is ", _jsx(_components.code, {
+          children: "resolve()"
+        }), " ed."]
+      }), "\n", _jsxs(_components.li, {
+        children: ["rejected - When the promises is ", _jsx(_components.code, {
+          children: "reject()"
+        }), " ed."]
+      }), "\n", _jsx(_components.li, {
+        children: "pending - When the promise is still processing."
+      }), "\n"]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "const wait = (time) => new Promise((resolve) => setTimeout(resolve, time));\n\nwait(3000)\n  .then(() => console.log(\"Hi Paaji!\"))\n  .catch((err) => console.log(err)); // 'Hi Paaji!'\n"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["We can chain ", _jsx(_components.code, {
+        children: ".then()"
+      }), " and ", _jsx(_components.code, {
+        children: ".catch()"
+      }), " methods on promises."]
+    }), "\n", _jsx("div", {
+      id: "async-await",
+      children: _jsx(StepLargeCustom, {
+        number: "12",
+        title: "Async / Await"
+      })
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "First of all we have the async keyword, which you put in front of a function declaration\nto turn it into an async function. An async function is a function that knows how\nto expect the possibility of the await keyword being used to invoke asynchronous\ncode."
+      }), "\n"]
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "The advantage of an async function only becomes apparent when you combine it with the await keyword. await only works inside async functions within regular JavaScript code, however it can be used on its own with JavaScript modules."
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "Long story short:"
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsx(_components.li, {
+        children: "Async Await can be used to handle asynchronous code in a much cleaner and smaller way."
+      }), "\n", _jsxs(_components.li, {
+        children: ["The return value of Async functions are always Promises that can be ", _jsx(_components.code, {
+          children: "await"
+        }), "ed and results can be generated."]
+      }), "\n"]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "// returns a promise\nlet hello = async () => {\n  return \"Hello\";\n};\n\n// Chain a .then() to get the value\nhello().then((value) => console.log(value));\n"
+      })
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let apiCall = async () => {\n  const response = await fetch(\"someapi.cpom/json\");\n\n  if (!response.ok) throw new Error(\"Code Failed, Boo!\");\n\n  return response;\n};\napiCall();\n"
+      })
+    }), "\n", _jsx("div", {
+      id: "closures",
+      children: _jsx(StepLargeCustom, {
+        number: "13",
+        title: "Closures"
+      })
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "A closure is the combination of a function bundled together (enclosed) with references\nto its surrounding state (the lexical environment). In other words, a closure gives\nyou access to an outer function’s scope from an inner function. In JavaScript, closures\nare created every time a function is created, at function creation time."
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["Before undersanding closures, lets understand ", _jsx(HighlightBox, {
+        children: "Lexical Scope"
+      })]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "function start() {\n  var name = \"Manu\"; // name is a local variable created by start()\n  function displayName() {\n    // displayName() is the inner function, a `closure`\n    alert(name); // use variable declared in the parent function\n  }\n  displayName();\n}\nstart(); // \"Manu\" alert box is displayed\n"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "Here:"
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "displayName()"
+        }), " method is an inner function, which is only available inside the body of ", _jsx(_components.code, {
+          children: "start()"
+        }), " method"]
+      }), "\n", _jsxs(_components.li, {
+        children: ["Interesting fact is that the method ", _jsx(_components.code, {
+          children: "displayName()"
+        }), " knows that there is a variable ", _jsx(_components.code, {
+          children: "name"
+        }), " OUTSIDE of the ", _jsx(_components.code, {
+          children: "displayName()"
+        }), "'s body. This is because inner functions have access to the parent's variables and methods."]
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["Coming back to ", _jsx(HighlightBox, {
+        children: _jsx("strong", {
+          children: "Closures"
+        })
+      })]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "function startClosure() {\n  var name = \"Manu\";\n  function displayName() {\n    alert(name);\n  }\n  return displayName;\n}\n\nvar fun = startClosure();\nfun(); // \"Manu\" is alerted\n"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["Precisely, A closure is the combination of a function and the lexical environment within which that function was declared.\nWhich means, That an inner function will know the it's surroundings, i.e. the parent scope and the collective ", _jsx(_components.code, {
+        children: "thing"
+      }), " is called a closure."]
+    }), "\n", _jsx(_components.p, {
+      children: "Here,\nThe instance of displayName maintains a reference to its lexical environment, within which the variable name exists. For this reason, when fun() is invoked, the variable name remains available for use, and \"Manu\" is passed to alert."
+    }), "\n", _jsx(StepCheck, {
+      title: "Closures are good for data encapsulation - which is if you want to hide the implementation of some functions."
+    }), "\n", _jsx(StepCheck, {
+      title: "Currying is one use of closures."
+    }), "\n", _jsx(StepCheck, {
+      title: "Closures' variables are NOT garbage collected - memory leaks can happen."
+    }), "\n", _jsx("div", {
+      id: "prototypes",
+      children: _jsx(StepLargeCustom, {
+        number: "14",
+        title: "Prototypes"
+      })
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "JavaScript is often described as a prototype-based language — to provide inheritance,\nobjects can have a prototype object, which acts as a template object that it inherits\nmethods and properties from."
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["Javascript implicitly / internally puts the ", _jsx(_components.code, {
+        children: "__proto__"
+      }), " object. When we craete anything like a function or an object, Javascript add the ", _jsx(_components.strong, {
+        children: "proto"
+      }), " object to it with properties and methods."]
+    }), "\n", _jsx(_components.h3, {
+      children: "Prototypal Inheritance"
+    }), "\n", _jsx(_components.p, {
+      children: "In Javascript, we achieve OOPs inheritance through Prototypes."
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "let firstObject = {\n  name: \"Manu\",\n  programming: \"Next.js\",\n  age: 21,\n\n  welcome: function () {\n    console.log(`${this.name} write in ${this.programming}`);\n  },\n};\n\nlet secondObject = {\n  name: \"Leo\",\n  age: 24,\n};\n\nsecondObject.__proto__ = firstObject;\n\nconsole.log(secondObject.programming);\n"
+      })
+    }), "\n", _jsx("div", {
+      id: "debouncing",
+      children: _jsx(StepLargeCustom, {
+        number: "14",
+        title: "Debouncing"
+      })
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "Debouncing precisely is delaying some operation so that it is not called on every iteration instantly."
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "Explaining the above statement: Debouce is used when one wants to delay some operation with some specific amount of time."
+    }), "\n", _jsx(_components.p, {
+      children: "Lets take an example:"
+    }), "\n", _jsx(HighlightBox, {
+      children: "Codesandbox:"
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.a, {
+        href: "https://codesandbox.io/s/proud-surf-uiu2v?file=/src/index.js",
+        children: "Manu Arora's create username debounce\nexample"
+      })
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "import \"./styles.css\";\nlet inputEle = document.getElementById(\"inputElement\");\nlet username = document.getElementById(\"username\");\n\nlet generateUsername = (e) => {\n  username.innerHTML = e.target.value.split(\" \").join(\"-\");\n};\n\ninputEle.addEventListener(\"keyup\", generateUsername, 300);\n"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "The above code takes in names, splits and joins with a hyphen, and prints the new string as a username."
+    }), "\n", _jsx(_components.p, {
+      children: "The native behaviour will be to spit out on every keyup, which is browser heavy task if implemented in a large scale system."
+    }), "\n", _jsx(_components.p, {
+      children: "Instead, what can be done is we can have debouncing in place. Debounce method takes in a delay, which infact, will delay the time between each keystroke (here, it'll be 300 ms) and only then the next request will be processed."
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "import \"./styles.css\";\nlet inputEle = document.getElementById(\"inputElement\");\nlet username = document.getElementById(\"username\");\n\nlet generateUsername = (e) => {\n  username.innerHTML = e.target.value.split(\" \").join(\"-\");\n};\nlet debounce = function (cb, delay) {\n  let timer;\n  return function () {\n    let context = this;\n    clearTimeout(timer); // to clear any previous timeouts - no accumulating garbage here in my world! ;)\n    timer = setTimeout(() => {\n      cb.apply(context, arguments);\n    }, delay);\n  };\n};\n\ninputEle.addEventListener(\"keyup\", debounce(generateUsername, 300));\n"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["We also ", _jsx(_components.code, {
+        children: "clearInterval()"
+      }), " to avoid unnecessary memory leaks."]
+    }), "\n", _jsx(_components.p, {
+      children: "Long story short: GetUsernames will be called on keyup - but only if there is a 300ms delay between each keystroke."
+    }), "\n", _jsx(Divider, {}), "\n", _jsx(_components.p, {
+      children: "Phew! That was one long article."
+    }), "\n", _jsx(_components.p, {
+      children: "That's it for this blog, if you liked it please share it on Twitter or any other social media platforms."
+    }), "\n", _jsxs(_components.p, {
+      children: ["Don't forget to look at the ", _jsx(_components.a, {
+        href: "https://manuarora.in/resources",
+        children: "Resources"
+      }), " and ", _jsx(_components.a, {
+        href: "https://manuarora.in/snippets",
+        children: "Snippets"
+      }), " page where I regularly update cool stuff for developers to make their lives easier."]
+    }), "\n", _jsx(_components.p, {
+      children: "✌️ Thanks!"
+    })]
+  });
+}
+function MDXContent(props = {}) {
+  const {wrapper: MDXLayout} = {
+    ..._provideComponents(),
+    ...props.components
+  };
+  return MDXLayout ? _jsx(MDXLayout, {
+    ...props,
+    children: _jsx(_createMdxContent, {
+      ...props
+    })
+  }) : _createMdxContent(props);
+}
+return {
+  default: MDXContent
+};
+function _missingMdxReference(id, component) {
+  throw new Error("Expected " + (component ? "component" : "object") + " `" + id + "` to be defined: you likely forgot to import, pass, or provide it.");
+}
+8:["$","$L11",null,{"mdxSource":{"compiledSource":"$12","frontmatter":{},"scope":{}},"frontMatter":{"wordCount":4138,"readingTime":{"text":"21 min read","minutes":20.68,"time":1240800,"words":4136},"slug":"ace-the-javascript-interview","title":"Ace the Javascript Interview","publishedAt":"2021-07-03","summary":"Ace your next Javascript Interview - Practice these topics in depth with examples.","image":"/static/images/crack-the-javascript-interview/banner.png"}}]
+d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+13:I[27201,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"IconMark"]
+b:null
+f:[["$","title","0",{"children":"Ace the Javascript Interview – David Jason"}],["$","meta","1",{"name":"description","content":"Ace your next Javascript Interview - Practice these topics in depth with examples."}],["$","link","2",{"rel":"canonical","href":"https://davidjason1820.github.io/blog/ace-the-javascript-interview/"}],["$","meta","3",{"property":"og:title","content":"Ace the Javascript Interview"}],["$","meta","4",{"property":"og:description","content":"Ace your next Javascript Interview - Practice these topics in depth with examples."}],["$","meta","5",{"property":"og:url","content":"https://manuarora.in/blog/ace-the-javascript-interview"}],["$","meta","6",{"property":"og:image","content":"https://manuarora.in/static/images/crack-the-javascript-interview/banner.png"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Ace the Javascript Interview"}],["$","meta","10",{"name":"twitter:description","content":"Ace your next Javascript Interview - Practice these topics in depth with examples."}],["$","meta","11",{"name":"twitter:image","content":"https://manuarora.in/static/images/crack-the-javascript-interview/banner.png"}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.cb52c2ca.ico","sizes":"64x64","type":"image/x-icon"}],["$","$L13","13",{}]]

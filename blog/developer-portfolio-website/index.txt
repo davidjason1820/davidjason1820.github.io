@@ -1,0 +1,418 @@
+1:"$Sreact.fragment"
+2:I[32161,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js"],"Settings"]
+3:I[63780,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js"],"Navbar"]
+4:I[96923,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js"],"default"]
+5:I[39756,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"default"]
+6:I[37457,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"default"]
+7:I[76841,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js"],"Footer"]
+9:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+c:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"ViewportBoundary"]
+e:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"MetadataBoundary"]
+10:I[68027,[],"default"]
+:HL["/_next/static/chunks/61d9c4497fb6045c.css","style"]
+:HL["/_next/static/media/Geist_Variable-s.p.92592eb2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"P":null,"b":"BfAUklJHneKRHjcX7M6Cc","c":["","blog","developer-portfolio-website",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","developer-portfolio-website","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/61d9c4497fb6045c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/e04df60e78805e60.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/7720c7646902e7e0.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/6d2f6d95d8ce8e56.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/f484f9227cb89bbe.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"geistsans_d5a4f12f-module__Ur3q_a__variable font-sans antialiased","suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-display bg-theme-bg","children":[["$","$L2",null,{}],["$","$L3",null,{}],["$","main",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}],["$","$L7",null,{}],null]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L8",[["$","script","script-0",{"src":"/_next/static/chunks/4a89dbe40e72eed5.js","async":true,"nonce":"$undefined"}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],{},null,false,false]},null,false,false]},null,false,false]},null,false,false],["$","$1","h",{"children":[null,["$","$Lc",null,{"children":"$Ld"}],["$","div",null,{"hidden":true,"children":["$","$Le",null,{"children":["$","$a",null,{"name":"Next.Metadata","children":"$Lf"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],false]],"m":"$undefined","G":["$10",[]],"S":true}
+11:I[19404,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js","/_next/static/chunks/4a89dbe40e72eed5.js"],"default"]
+12:T5d17,"use strict";
+const {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];
+const {useMDXComponents: _provideComponents} = arguments[0];
+function _createMdxContent(props) {
+  const _components = {
+    a: "a",
+    code: "code",
+    h1: "h1",
+    h2: "h2",
+    h3: "h3",
+    h4: "h4",
+    li: "li",
+    p: "p",
+    pre: "pre",
+    ul: "ul",
+    ..._provideComponents(),
+    ...props.components
+  }, {Button, Image, StepCheck, VideoComponent} = _components;
+  if (!Button) _missingMdxReference("Button", true);
+  if (!Image) _missingMdxReference("Image", true);
+  if (!StepCheck) _missingMdxReference("StepCheck", true);
+  if (!VideoComponent) _missingMdxReference("VideoComponent", true);
+  return _jsxs(_Fragment, {
+    children: [_jsx(VideoComponent, {
+      videoUrl: "https://www.youtube.com/embed/Nk0prXw6oFc"
+    }), "\n", _jsx("br", {}), "\n", _jsx(Button, {
+      text: "Live Demo",
+      url: "https://simple-developer-portfolio-website.vercel.app/"
+    }), "\n", _jsx(Button, {
+      text: "Source Code",
+      url: "https://github.com/manuarora700/simple-developer-portfolio-website"
+    }), "\n", _jsxs(_components.p, {
+      children: ["If you're a Developer (Front-end / Back-end / Full-Stack) and you don't have a ", _jsx(_components.a, {
+        href: "https://manuarora.in",
+        children: "portfolio website"
+      }), ", you're already late to the party. Having a portfolio website not only establishes you as a brand, but can be a all-in-one place for all your activities."]
+    }), "\n", _jsx(_components.p, {
+      children: "For example, You can write technical blogs (Like I do) and share your knowledge with other people."
+    }), "\n", _jsx(_components.p, {
+      children: "Share resources and links to helpful websites."
+    }), "\n", _jsx(_components.p, {
+      children: "Share code snippets that are used on a regular basis and are just copy-paste snippets."
+    }), "\n", _jsx(_components.p, {
+      children: "The use cases are endless."
+    }), "\n", _jsxs(_components.p, {
+      children: ["I've come up with a boilerplate website that looks amazing, has optimized React code, is Mobile responsive and most of all, it is deployed in 3 steps. (Thanks to ", _jsx(_components.a, {
+        href: "https://vercel.com",
+        children: "Vercel"
+      }), "). The page design is inspired by ", _jsx(_components.a, {
+        href: "https://kevinclark.ca",
+        children: "Kevin Clark"
+      }), ". I tried to keep it as simple as possible."]
+    }), "\n", _jsx(_components.h1, {
+      children: "Website features and structure"
+    }), "\n", _jsx(_components.h3, {
+      children: "The boilerplate website already comes up with features such as:"
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsx(_components.li, {
+        children: "Dark mode support."
+      }), "\n", _jsx(_components.li, {
+        children: "Built in Next.js - Easy routing and blazing-fast."
+      }), "\n", _jsx(_components.li, {
+        children: "Styled with tailwindcss - Simple classes embedded directly in the HTML"
+      }), "\n", _jsx(_components.li, {
+        children: "Deployed on Vercel"
+      }), "\n", _jsxs(_components.li, {
+        children: ["Uses modern animations like ", _jsx(_components.a, {
+          href: "https://roughnotation.com",
+          children: "Rough Notation"
+        })]
+      }), "\n", _jsx(_components.li, {
+        children: "Uses tailwindcss built in animations."
+      }), "\n", _jsx(_components.li, {
+        children: "Meta tags for all the pages - I've built a custom Meta component for the same."
+      }), "\n"]
+    }), "\n", _jsx(_components.h3, {
+      children: "The website is divided into 5 pages:"
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "/Homepage"
+        }), " - Who you are, what you do, your latest GitHub Repositories"]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "/About"
+        }), " - Who you are, what is your Tech Stack, Your social links."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "/Experience"
+        }), " - Your work experience, Education and Internships"]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "/Projects"
+        }), " - Your standalone projects, SaaS products and/or research projects."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "/Contact"
+        }), " - Contact form - Taken from ", _jsx(_components.a, {
+          href: "https://tailwindmasterkit.com",
+          children: "TailwindMasterKit"
+        })]
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "I'm continuously working on it, going to add Blog pages and individual project pages into the same repository"
+    }), "\n", _jsx(_components.h3, {
+      children: "Deploying the application"
+    }), "\n", _jsx(_components.p, {
+      children: "You will have to clone the repository and make necessary changes (Customize it to make it yours) and deploy it on vercel for hosting."
+    }), "\n", _jsx(StepCheck, {
+      title: "Clone the repository from GitHub"
+    }), "\n", _jsx(StepCheck, {
+      title: "Make Changes - Edit texts, images, put in your data"
+    }), "\n", _jsx(StepCheck, {
+      title: "Push your changes to your GitHub Repository"
+    }), "\n", _jsx(StepCheck, {
+      title: "Connect Vercel with the existing GitHub Repo"
+    }), "\n", _jsx(StepCheck, {
+      title: "Congratulations - Your website is live."
+    }), "\n", _jsx(_components.h4, {
+      children: "Clone the repository"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-bash",
+        children: "git clone https://github.com/manuarora700/simple-developer-portfolio-website\n"
+      })
+    }), "\n", _jsx(_components.h4, {
+      children: "Download locally and install node modules"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-bash",
+        children: "npm install\n// or\nnpm i\n// or\nyarn\n"
+      })
+    }), "\n", _jsx(_components.h4, {
+      children: "Make the changes - commit code - push your code to the repo"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-bash",
+        children: "git add .\ngit commit -m \"changes made\"\ngit push\n"
+      })
+    }), "\n", _jsx(_components.h4, {
+      children: "Create an account on Vercel and add your existing GitHub Project."
+    }), "\n", _jsx(_components.p, {
+      children: "Once connected, you can keep on making changes and it'll reflect on the website instantly. Change code and push to the repo. That is it."
+    }), "\n", _jsx(Image, {
+      src: "/static/images/developer-portfolio-website/vercel.png"
+    }), "\n", _jsx(_components.h1, {
+      children: "Building and workflow"
+    }), "\n", _jsx(_components.h3, {
+      children: "Tech Stack"
+    }), "\n", _jsxs(_components.p, {
+      children: ["The website is built in my favourite Tech Stack and deployed on ", _jsx(_components.a, {
+        href: "https://vercel.com",
+        children: "Vercel"
+      })]
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: [_jsx(_components.a, {
+          href: "https://nextjs.org",
+          children: "Next.js"
+        }), " for building React Components."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.a, {
+          href: "https://tailwindcss.com",
+          children: "tailwindcss"
+        }), " for styling."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.a, {
+          href: "https://roughnotation.com",
+          children: "React Rough Notation"
+        }), " for Hero section highlighting."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.a, {
+          href: "https://vercel.com",
+          children: "Vercel"
+        }), " for deployments and CI/CD."]
+      }), "\n"]
+    }), "\n", _jsx(_components.h3, {
+      children: "Folder structure"
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "/components"
+        }), " is where all the components live."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "/pages"
+        }), " is where all the pages / routes live."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "/public"
+        }), " is for all the static assets like images and videos"]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.code, {
+          children: "/styles"
+        }), " is a global place for all the root level styles. Tailwind base modules go here."]
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "It is simple. Not much required 🥺"
+    }), "\n", _jsx(_components.h2, {
+      children: "Container Layour"
+    }), "\n", _jsxs(_components.p, {
+      children: ["I have kept ", _jsx(_components.code, {
+        children: "Navbar"
+      }), ", ", _jsx(_components.code, {
+        children: "MainContent"
+      }), ", and ", _jsx(_components.code, {
+        children: "Footer"
+      }), " in the ", _jsx(_components.code, {
+        children: "<ContainerBlock></ContainerBlock>"
+      }), " element. I did this because I wanted to have a root level layout which accepts ", _jsx(_components.code, {
+        children: "children"
+      }), " as a prop and has Navbar, Footer and Meta Component by default."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["It accepts ", _jsx(_components.code, {
+        children: "Meta Properties"
+      }), " and ", _jsx(_components.code, {
+        children: "children"
+      }), " as a prop."]
+    }), "\n", _jsx(_components.p, {
+      children: "One could write meta properties for a components as:"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "<ContainerBlock\n  title=\"Blogs - My Website\"\n  description=\"This is a dummy description\"\n>\n  // Code related to the page you're going to developer\n  <Blog />\n</ContainerBlock>\n"
+      })
+    }), "\n", _jsx(_components.h2, {
+      children: "Navbar Component"
+    }), "\n", _jsx(Image, {
+      src: "/static/images/developer-portfolio-website/navbar.png"
+    }), "\n", _jsxs(_components.p, {
+      children: ["Navbar is pretty simple, It is a ", _jsx(_components.code, {
+        children: "Flex"
+      }), " layout that accepts three flex items - Home Container, Links Container and Social Container."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["Have included a separate ", _jsx(_components.code, {
+        children: "Links Container"
+      }), " flex item for the mobile view that is only visible on small screens."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["Navbar also has a button that toggles between ", _jsx(_components.code, {
+        children: "Dark Mode"
+      }), " and ", _jsx(_components.code, {
+        children: "Light Mode"
+      }), ". This is done with the ", _jsx(_components.a, {
+        href: "https://www.npmjs.com/package/next-themes",
+        children: "Next themes"
+      }), " package."]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "\nimport React, { useEffect, useState } from \"react\";\nimport { useTheme } from \"next-themes\";\n\n...\nexport default function Navbar() {\n    const { theme, setTheme } = useTheme();\n    ...\n    ...\n    return (\n        ...\n        ...\n        <button\n            aria-label=\"Toggle Dark Mode\"\n            type=\"button\"\n            className=\"w-10 h-10 p-3 rounded focus:outline-none\"\n            onClick={() => setTheme(theme === \"dark\" ? \"light\" : \"dark\")}\n          >\n\n              <svg\n                xmlns=\"http://www.w3.org/2000/svg\"\n                viewBox=\"0 0 24 24\"\n                fill=\"currentColor\"\n                stroke=\"currentColor\"\n                className=\"w-4 h-4 text-yellow-500 dark:text-yellow-500\"\n              >\n                {theme === \"dark\" ? (\n                  <path\n                    strokeLinecap=\"round\"\n                    strokeLinejoin=\"round\"\n                    strokeWidth={2}\n                    d=\"M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z\"\n                  />\n                ) : (\n                  <path\n                    strokeLinecap=\"round\"\n                    strokeLinejoin=\"round\"\n                    strokeWidth={2}\n                    d=\"M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z\"\n                  />\n                )}\n              </svg>\n\n          </button>\n    );\n...\n...\n"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["For this snippet to work, A ", _jsx(_components.code, {
+        children: "Provider"
+      }), " has to be present in the root ", _jsx(_components.code, {
+        children: "_app.js"
+      }), " file that holds all the components together."]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "import \"../styles/globals.css\";\nimport { ThemeProvider } from \"next-themes\";\n\nfunction MyApp({ Component, pageProps }) {\n  return (\n    <ThemeProvider defaultTheme=\"light\" attribute=\"class\">\n      <Component {...pageProps} />\n    </ThemeProvider>\n  );\n}\n\nexport default MyApp;\n"
+      })
+    }), "\n", _jsx(_components.h2, {
+      children: "Hero Section"
+    }), "\n", _jsx(Image, {
+      src: "/static/images/developer-portfolio-website/hero.png"
+    }), "\n", _jsx(_components.p, {
+      children: "Hero section was the most fun to build. It has three things:"
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsx(_components.li, {
+        children: "React Rough Notation for box highlighting"
+      }), "\n", _jsx(_components.li, {
+        children: "Grid for dividing Hero into two parts"
+      }), "\n", _jsx(_components.li, {
+        children: "And my beautiful Avatar :p"
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["Rough notation is easy to integrate. Wrap the text element with ", _jsx(_components.code, {
+        children: "RoughNotationGroup"
+      }), " and ", _jsx(_components.code, {
+        children: "RoughNotation"
+      }), " text elements."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["For this, I created a separate component called ", _jsx(_components.code, {
+        children: "RainbowHighlight"
+      }), " that takes into consideration the ", _jsx(_components.code, {
+        children: "animationDuration"
+      }), " property too."]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js:RainbowHighlight.js",
+        children: "import React from \"react\";\nimport { RoughNotation } from \"react-rough-notation\";\n\nexport const RainbowHighlight = ({ color, children }) => {\n  // Change the animation duration depending on length of text we're animating (speed = distance / time)\n  const animationDuration = Math.floor(30 * children.length);\n\n  return (\n    <RoughNotation\n      type=\"highlight\"\n      multiline={true}\n      padding={[0, 2]}\n      iterations={1}\n      animationDuration={animationDuration}\n      color={color}\n    >\n      {children}\n    </RoughNotation>\n  );\n};\n"
+      })
+    }), "\n", _jsx(_components.p, {
+      children: "Then, I simply integrated this snippet into the Hero section."
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js:Hero.js",
+        children: "<RoughNotationGroup show={true}>\n    <RainbowHighlight color={colors[0]}>\n    <h1 className=\"text-4xl md:text-8xl font-bold text-gray-700 dark:text-gray-200 my-2\">\n        Developer.\n    </h1>\n    </RainbowHighlight>\n    <RainbowHighlight color={colors[1]}>\n    <h1 className=\"text-4xl md:text-8xl font-bold text-gray-700 dark:text-gray-200 my-2\">\n        Designer.\n    </h1>\n    </RainbowHighlight>\n    <RainbowHighlight color={colors[2]}>\n    <h1 className=\"text-4xl md:text-8xl font-bold text-gray-700 dark:text-gray-200 my-2\">\n        Programmer.\n    </h1>\n    </RainbowHighlight>\n    <RainbowHighlight color={colors[3]}>\n    <h1 className=\"text-4xl md:text-8xl font-bold text-gray-700 dark:text-gray-200 my-2\">\n        Youtuber.\n    </h1>\n    </RainbowHighlight>\n</RoughNotationGroup>\n"
+      })
+    }), "\n", _jsx(_components.h2, {
+      children: "Projects section"
+    }), "\n", _jsx(Image, {
+      src: "/static/images/developer-portfolio-website/projects.png"
+    }), "\n", _jsx(_components.p, {
+      children: "Used tailwind grids for aligning project cards."
+    }), "\n", _jsx(_components.p, {
+      children: "Hover effect is a simple scale-on-hover effect that can be done easily with tailwind"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "<div className=\"relative overflow-hidden\">\n  <img\n    src=\"/static/images/developer-portfolio-website/projects.png\"\n    alt=\"portfolio\"\n    className=\"transform hover:scale-125 transition duration-2000 ease-out\"\n  />\n  <h1 className=\"absolute top-10 left-10 text-gray-50 font-bold text-xl bg-red-500 rounded-md px-2\">\n    Tailwind Master Kit\n  </h1>\n  <h1 className=\"absolute bottom-10 left-10 text-gray-50 font-bold text-xl\">\n    01\n  </h1>\n</div>\n"
+      })
+    }), "\n", _jsx(_components.h2, {
+      children: "Experience section"
+    }), "\n", _jsx(Image, {
+      src: "/static/images/developer-portfolio-website/experience.png"
+    }), "\n", _jsxs(_components.p, {
+      children: ["I've created a simple, standard card for each 'Experience' or 'Work related exposure' that you hold. Connected with a custom animation ", _jsx(_components.code, {
+        children: "animationPulse"
+      }), " built just with tailwindcss (It is powerful!)."]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js:Experience.js",
+        children: " {/* Experience card */}\n<div className=\"relative experience-card border p-4 rounded-md shadow-xl bg-white dark:bg-gray-800 z-10 mx-4\">\n    <h1 className=\"absolute -top-10 md:-left-10 md:-top-10 text-4xl text-gray-200 font-bold dark:text-gray-800\">\n        2021\n    </h1>\n    <h1 className=\"font-semibold text-xl\">Software Developer</h1>\n    <a href=\"https://mroads.com\" className=\"text-gray-500\">\n        mroads\n    </a>\n    <p className=\"text-gray-600 dark:text-gray-400 my-2\">\n        Contributed to our flagship product - Panna - which is an AI\n        powered candidate interviewing product.\n    </p>\n</div>\n<div className=\"divider-container flex flex-col items-center -mt-2\">\n    <div className=\"w-4 h-4 bg-green-500 rounded-full relative z-10\">\n        <div className=\"w-4 h-4 bg-green-500 rounded-full relative z-10 animate-ping\"></div>\n    </div>\n    <div className=\"w-1 h-24 bg-gray-200 dark:bg-gray-500 rounded-full -mt-2\"></div>\n</div>\n"
+      })
+    }), "\n", _jsx(_components.h2, {
+      children: "About section"
+    }), "\n", _jsx(Image, {
+      src: "/static/images/developer-portfolio-website/about.png"
+    }), "\n", _jsx(_components.p, {
+      children: "About section is where all your social links and things related to you 'As a person' comes in. I kept it very simple and descriptive. Have also included the tech stack that a full-stack developer might use. Ignore the bullshit I've written because didn't really want to write lorem text."
+    }), "\n", _jsx(_components.p, {
+      children: "Created a custom hover effect wherein a border-bottom appears on hover With a slight transition, looks smooth. 😇"
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-js",
+        children: "<div className=\"flex flex-row justify-start items-center\">\n  <a\n    href=\"https://twitter.com\"\n    className=\"flex flex-row items-center space-x-4 group\"\n  >\n    <div className=\"my-4\">&rarr;</div>\n    <p className=\"text-lg text-gray-500 font-mono relative overflow-hidden dark:text-gray-300\">\n      <div className=\"absolute h-0.5 w-full bg-gray-400 bottom-0 transform -translate-x-24 group-hover:translate-x-0 transition duration-300\"></div>\n      Twitter\n    </p>\n  </a>\n</div>\n"
+      })
+    }), "\n", _jsx(_components.h2, {
+      children: "Contact section"
+    }), "\n", _jsx(Image, {
+      src: "/static/images/developer-portfolio-website/contact.png"
+    }), "\n", _jsxs(_components.p, {
+      children: ["Contact section is directly taken from ", _jsx(_components.a, {
+        href: "https://tailwindmasterkit.com",
+        children: "Tailwind Master Kit"
+      }), "."]
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.code, {
+        children: "Tailwind Master Kit"
+      }), " is a components and templates marketplace for Tailwind projects. They have drag and drop pieces of code snippets that you can directly embed into your projects with ease."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["I've used one of their ", _jsx(_components.a, {
+        href: "https://www.tailwindmasterkit.com/components/marketing/sections/contact",
+        children: "Contact Section Form"
+      }), " which is a free one."]
+    }), "\n", _jsx(_components.h1, {
+      children: "Conclusion"
+    }), "\n", _jsx(_components.p, {
+      children: "The template is one complete website that covers all the aspects that recruiters are looking for. A website should be your living and breathing CV. My personal website has helped me land technical interview at big companies."
+    }), "\n", _jsx(StepCheck, {
+      title: "Built with Next.js - shows you're comfortable with React and frameworks around the same"
+    }), "\n", _jsx(StepCheck, {
+      title: "Used tailwindcss - goes on to show that you're comfortable with css frameworks and are willing to develop websites at rapid speeds."
+    }), "\n", _jsx(StepCheck, {
+      title: "Vercel for deployment - shows that you're comfortable with GitHub, Git and CI/CD workflows"
+    }), "\n", _jsx(_components.p, {
+      children: "You can customize the website to the core and you're free to use it in any way (Just don't use my image please ;_;)"
+    }), "\n", _jsxs(_components.p, {
+      children: ["I really enjoyed building this template from the ground up. If you like it, please leave a star ⭐️ at the ", _jsx(_components.a, {
+        href: "https://github.com/manuarora700/simple-developer-portfolio-website",
+        children: "GitHub Repository"
+      })]
+    }), "\n", _jsx(_components.p, {
+      children: "Peace ✌️"
+    })]
+  });
+}
+function MDXContent(props = {}) {
+  const {wrapper: MDXLayout} = {
+    ..._provideComponents(),
+    ...props.components
+  };
+  return MDXLayout ? _jsx(MDXLayout, {
+    ...props,
+    children: _jsx(_createMdxContent, {
+      ...props
+    })
+  }) : _createMdxContent(props);
+}
+return {
+  default: MDXContent
+};
+function _missingMdxReference(id, component) {
+  throw new Error("Expected " + (component ? "component" : "object") + " `" + id + "` to be defined: you likely forgot to import, pass, or provide it.");
+}
+8:["$","$L11",null,{"mdxSource":{"compiledSource":"$12","frontmatter":{},"scope":{}},"frontMatter":{"wordCount":1618,"readingTime":{"text":"9 min read","minutes":8.08,"time":484800,"words":1616},"slug":"developer-portfolio-website","title":"Free portfolio website template that gets you hired in 2021","publishedAt":"2021-08-02","summary":"Build a modern, minimal portfolio website with Next.js and tailwindcss for developers that gets you hired for Full Stack Developer roles in 2021.","image":"/static/images/developer-portfolio-website/banner.png"}}]
+d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+13:I[27201,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"IconMark"]
+b:null
+f:[["$","title","0",{"children":"Free portfolio website template that gets you hired in 2021 – David Jason"}],["$","meta","1",{"name":"description","content":"Build a modern, minimal portfolio website with Next.js and tailwindcss for developers that gets you hired for Full Stack Developer roles in 2021."}],["$","link","2",{"rel":"canonical","href":"https://davidjason1820.github.io/blog/developer-portfolio-website/"}],["$","meta","3",{"property":"og:title","content":"Free portfolio website template that gets you hired in 2021"}],["$","meta","4",{"property":"og:description","content":"Build a modern, minimal portfolio website with Next.js and tailwindcss for developers that gets you hired for Full Stack Developer roles in 2021."}],["$","meta","5",{"property":"og:url","content":"https://manuarora.in/blog/developer-portfolio-website"}],["$","meta","6",{"property":"og:image","content":"https://manuarora.in/static/images/developer-portfolio-website/banner.png"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Free portfolio website template that gets you hired in 2021"}],["$","meta","10",{"name":"twitter:description","content":"Build a modern, minimal portfolio website with Next.js and tailwindcss for developers that gets you hired for Full Stack Developer roles in 2021."}],["$","meta","11",{"name":"twitter:image","content":"https://manuarora.in/static/images/developer-portfolio-website/banner.png"}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.cb52c2ca.ico","sizes":"64x64","type":"image/x-icon"}],["$","$L13","13",{}]]

@@ -1,0 +1,260 @@
+1:"$Sreact.fragment"
+2:I[19404,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js","/_next/static/chunks/4a89dbe40e72eed5.js"],"default"]
+6:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+3:T2cfd,"use strict";
+const {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];
+const {useMDXComponents: _provideComponents} = arguments[0];
+function _createMdxContent(props) {
+  const _components = {
+    a: "a",
+    blockquote: "blockquote",
+    em: "em",
+    li: "li",
+    p: "p",
+    strong: "strong",
+    ul: "ul",
+    ..._provideComponents(),
+    ...props.components
+  }, {Image, StepCheck, StepLarge} = _components;
+  if (!Image) _missingMdxReference("Image", true);
+  if (!StepCheck) _missingMdxReference("StepCheck", true);
+  if (!StepLarge) _missingMdxReference("StepLarge", true);
+  return _jsxs(_Fragment, {
+    children: [_jsx(Image, {
+      priority: true
+    }), "\n", _jsxs(_components.p, {
+      children: ["For all the developers out there who are working with ", _jsx(_components.a, {
+        href: "https://reactjs.org",
+        children: "React"
+      }), " and are ", _jsx(_components.em, {
+        children: "NOT"
+      }), " working with ", _jsx(_components.a, {
+        href: "https://nextjs.org",
+        children: "Next JS"
+      }), " are missing out on the best framework available out there.\nEven my personal website ", _jsx(_components.a, {
+        href: "https://manuarora.in",
+        children: "manuarora.in"
+      }), " is built with Next JS."]
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.a, {
+        href: "https://nextjs.org",
+        children: "Next JS"
+      }), " is a production ready framework for react to build and ship React applications faster. It is developed by ", _jsx(_components.a, {
+        href: "https://vercel.com",
+        children: "Vercel"
+      }), " which also manages hosting of modern day frameworks. You can connect your Next JS Git repository with vercel, it deploys the website on every commit."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["Some of the ", _jsx(_components.strong, {
+        children: "features"
+      }), " of Next JS are:"]
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: [_jsx(_components.strong, {
+          children: "Hybrid"
+        }), ": SSG and SSR (Static Site Generation, Sever Side Rendering)"]
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.strong, {
+          children: "File System Routing"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.strong, {
+          children: "API Support"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.strong, {
+          children: "Typescript Support"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.strong, {
+          children: "Image Optimization"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.strong, {
+          children: "Zero Config"
+        })
+      }), "\n", _jsx(_components.li, {
+        children: _jsx(_components.strong, {
+          children: "NextJS Analytics"
+        })
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["As mentioned on the official ", _jsx(_components.a, {
+        href: "https://nextjs.org",
+        children: "Next JS"
+      }), " website:"]
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "“Next.js gives you the best developer experience with all the features you need for production: hybrid static & server rendering, TypeScript support, smart bundling, route pre-fetching, and more. No config needed.”"
+      }), "\n"]
+    }), "\n", _jsx(_components.p, {
+      children: "It is really important for React developers to learn Next JS and implement it in their workflow."
+    }), "\n", _jsxs(_components.p, {
+      children: ["Here is a list of ", _jsx(_components.strong, {
+        children: "Top 5 Next JS resources"
+      }), " to learn Next JS in 2020."]
+    }), "\n", _jsx(StepLarge, {
+      title: "Fireship.io - Next JS Firebase course"
+    }), "\n", _jsx(Image, {
+      priority: true
+    }), "\n", _jsxs(_components.p, {
+      children: ["If you've taken any course from ", _jsx(_components.a, {
+        href: "https://fireship.io",
+        children: "fireship.io"
+      }), " or watched ", _jsx(_components.strong, {
+        children: "Jeff's"
+      }), " ", _jsx(_components.a, {
+        href: "https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA",
+        children: "Youtube Channel"
+      }), " then you know what I'm talking about. This Next JS course is to the point and precise. Jeff follows a fast paced teaching approach, explaining all the concepts in great detail."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["Also, you get to ", _jsx(_components.a, {
+        href: "https://next.fireship.io",
+        children: "build a project"
+      }), " from scratch which is a big plus. I'm a huge fan of fireship's real world projects, and here we build a blogging platform (Medium, Dev.to style) with real world authentication, username generation, image uploads and more."]
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.strong, {
+        children: "Benefits"
+      })
+    }), "\n", _jsx(StepCheck, {
+      title: "Fast paced approach."
+    }), "\n", _jsx(StepCheck, {
+      title: "Real world project."
+    }), "\n", _jsx(StepCheck, {
+      title: "Complex concepts amazingly explained (SSR, SSG ISR, Routing)."
+    }), "\n", _jsxs(_components.p, {
+      children: ["Link to the course: ", _jsx(_components.a, {
+        href: "https://fireship.io/courses/react-next-firebase/",
+        children: "react-next-firebase"
+      })]
+    }), "\n", _jsx(StepLarge, {
+      title: "Academind - Next JS and React The Complete Guide"
+    }), "\n", _jsx(Image, {
+      priority: true
+    }), "\n", _jsxs(_components.p, {
+      children: ["I've taken Maximilian's courses in the past (Angular and Javascript course) and I love his teaching style. Recently he has come up with a ", _jsx(_components.a, {
+        href: "https://www.udemy.com/course/nextjs-react-the-complete-guide/?couponCode=D_0321",
+        children: "Next JS"
+      }), " course which is highly promising. The good thing about this course is that he has included a summary module which can be referenced if you get stuck."]
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.strong, {
+        children: "Benefits"
+      })
+    }), "\n", _jsx(StepCheck, {
+      title: "Easy to understand, No prior React experience required."
+    }), "\n", _jsx(StepCheck, {
+      title: "Real world project included."
+    }), "\n", _jsx(StepCheck, {
+      title: "Thorough explanation on every key concept."
+    }), "\n", _jsxs(_components.p, {
+      children: ["Link to the course: ", _jsx(_components.a, {
+        href: "https://www.udemy.com/course/nextjs-react-the-complete-guide/?couponCode=D_0321",
+        children: "Next JS & React - The Complete Guide"
+      })]
+    }), "\n", _jsx(StepLarge, {
+      title: "Codedamn - Next JS Learning Path"
+    }), "\n", _jsx(Image, {
+      priority: true
+    }), "\n", _jsx(_components.p, {
+      children: "This Next JS course comes with a learning path. Here, You build as you go. You can choose the learning path (Next JS, React basics) and proceed accordingly. The course instructor, Mehul Mohan, explains each concept clearly and concisely. There are also real-world projects included within the portal itself."
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.strong, {
+        children: "Benefits"
+      })
+    }), "\n", _jsx(StepCheck, {
+      title: "Absolutely Free course."
+    }), "\n", _jsx(StepCheck, {
+      title: "Complex, advanced concepts explained in great detail."
+    }), "\n", _jsx(StepCheck, {
+      title: "Development to deployment."
+    }), "\n", _jsxs(_components.p, {
+      children: ["Link to the course: ", _jsx(_components.a, {
+        href: "https://codedamn.com/learning-paths/nextjs-mastery",
+        children: "Codedamn - Next JS Learning Path"
+      })]
+    }), "\n", _jsx(StepLarge, {
+      title: "Mastering NextJS"
+    }), "\n", _jsx(Image, {
+      priority: true
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.a, {
+        href: "https://masteringnextjs.com",
+        children: "Mastering NextJS"
+      }), " is one of the first course I took on Next JS and I absolutely loved it. It is free and explains pretty much everything related to Next framework. Not only the videos are helpful but the code is extremely organized and follows best practices. Lee, who created the course, is an amazing instructor with an eye for minimal and clean design."]
+    }), "\n", _jsx(_components.p, {
+      children: _jsx(_components.strong, {
+        children: "Benefits"
+      })
+    }), "\n", _jsx(StepCheck, {
+      title: "Absolutely Free course."
+    }), "\n", _jsx(StepCheck, {
+      title: "Best practices for creating React projects"
+    }), "\n", _jsx(StepCheck, {
+      title: "Minimal and clean design."
+    }), "\n", _jsx(StepCheck, {
+      title: "Deployement to production."
+    }), "\n", _jsxs(_components.p, {
+      children: ["Link to the course: ", _jsx(_components.a, {
+        href: "https://masteringnextjs.com",
+        children: "Mastering NextJS"
+      })]
+    }), "\n", _jsx(StepLarge, {
+      title: "Filip Jerga - Next.js React and Node"
+    }), "\n", _jsx(Image, {
+      priority: true
+    }), "\n", _jsxs(_components.p, {
+      children: ["This course is divided into two parts, namely ", _jsx(_components.strong, {
+        children: "learning"
+      }), " and ", _jsx(_components.strong, {
+        children: "project"
+      }), ". The ", _jsx(_components.em, {
+        children: "learning"
+      }), " part deals with learning the core concepts of Next framework like SSG, SSR and ISR. The ", _jsx(_components.em, {
+        children: "Project"
+      }), " deals with creating an actual project (A portfolio application for developers) from scratch. Filip, the instructor of this course, focuses on a project driven approach.\n", _jsx(_components.strong, {
+        children: "Benefits"
+      })]
+    }), "\n", _jsx(StepCheck, {
+      title: "Project oriented course"
+    }), "\n", _jsx(StepCheck, {
+      title: "Custom CMS for managing data"
+    }), "\n", _jsx(StepCheck, {
+      title: "Integrating Next.js with Node.js"
+    }), "\n", _jsxs(_components.p, {
+      children: ["Link to the course: ", _jsx(_components.a, {
+        href: "https://www.udemy.com/course/awesome-nextjs-with-react-and-node-amazing-portfolio-app/",
+        children: "Complete Next.js with React & Node - Beautiful Portfolio App"
+      })]
+    }), "\n", _jsxs(_components.p, {
+      children: ["These were my top picks for learning Next.js in 2021. Do let me know on ", _jsx(_components.a, {
+        href: "https://twitter.com/mannpaaji",
+        children: "Twitter"
+      }), " or ", _jsx(_components.a, {
+        href: "https://linkedin.com/in/manuarora28",
+        children: "LinkedIn"
+      }), " if you found this post useful."]
+    })]
+  });
+}
+function MDXContent(props = {}) {
+  const {wrapper: MDXLayout} = {
+    ..._provideComponents(),
+    ...props.components
+  };
+  return MDXLayout ? _jsx(MDXLayout, {
+    ...props,
+    children: _jsx(_createMdxContent, {
+      ...props
+    })
+  }) : _createMdxContent(props);
+}
+return {
+  default: MDXContent
+};
+function _missingMdxReference(id, component) {
+  throw new Error("Expected " + (component ? "component" : "object") + " `" + id + "` to be defined: you likely forgot to import, pass, or provide it.");
+}
+0:{"buildId":"BfAUklJHneKRHjcX7M6Cc","rsc":["$","$1","c",{"children":[["$","$L2",null,{"mdxSource":{"compiledSource":"$3","frontmatter":{},"scope":{}},"frontMatter":{"wordCount":779,"readingTime":{"text":"4 min read","minutes":3.885,"time":233100,"words":777},"slug":"top-5-nextjs-resources","title":"Top 5 courses and resources to learn Next JS in 2021","publishedAt":"2020-03-19","summary":"Get the top 5 resources to learn Next JS in 2021 and take your React skills to the next level","image":"/static/images/top-5-nextjs-resources/nextjs.png"}}],["$L4"],"$L5"]}],"loading":null,"isPartial":false}
+4:["$","script","script-0",{"src":"/_next/static/chunks/4a89dbe40e72eed5.js","async":true}]
+5:["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]
+8:null

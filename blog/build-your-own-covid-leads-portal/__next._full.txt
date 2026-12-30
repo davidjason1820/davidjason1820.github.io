@@ -1,0 +1,415 @@
+1:"$Sreact.fragment"
+2:I[32161,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js"],"Settings"]
+3:I[63780,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js"],"Navbar"]
+4:I[96923,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js"],"default"]
+5:I[39756,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"default"]
+6:I[37457,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"default"]
+7:I[76841,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js"],"Footer"]
+9:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+c:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"ViewportBoundary"]
+e:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"MetadataBoundary"]
+10:I[68027,[],"default"]
+:HL["/_next/static/chunks/61d9c4497fb6045c.css","style"]
+:HL["/_next/static/media/Geist_Variable-s.p.92592eb2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"P":null,"b":"BfAUklJHneKRHjcX7M6Cc","c":["","blog","build-your-own-covid-leads-portal",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","build-your-own-covid-leads-portal","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/61d9c4497fb6045c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/e04df60e78805e60.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/7720c7646902e7e0.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/6d2f6d95d8ce8e56.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/f484f9227cb89bbe.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"geistsans_d5a4f12f-module__Ur3q_a__variable font-sans antialiased","suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-display bg-theme-bg","children":[["$","$L2",null,{}],["$","$L3",null,{}],["$","main",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}],["$","$L7",null,{}],null]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L8",[["$","script","script-0",{"src":"/_next/static/chunks/4a89dbe40e72eed5.js","async":true,"nonce":"$undefined"}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],{},null,false,false]},null,false,false]},null,false,false]},null,false,false],["$","$1","h",{"children":[null,["$","$Lc",null,{"children":"$Ld"}],["$","div",null,{"hidden":true,"children":["$","$Le",null,{"children":["$","$a",null,{"name":"Next.Metadata","children":"$Lf"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],false]],"m":"$undefined","G":["$10",[]],"S":true}
+11:I[19404,["/_next/static/chunks/e04df60e78805e60.js","/_next/static/chunks/7720c7646902e7e0.js","/_next/static/chunks/6d2f6d95d8ce8e56.js","/_next/static/chunks/f484f9227cb89bbe.js","/_next/static/chunks/4a89dbe40e72eed5.js"],"default"]
+12:T540d,"use strict";
+const {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];
+const {useMDXComponents: _provideComponents} = arguments[0];
+function _createMdxContent(props) {
+  const _components = {
+    a: "a",
+    blockquote: "blockquote",
+    code: "code",
+    h2: "h2",
+    li: "li",
+    ol: "ol",
+    p: "p",
+    pre: "pre",
+    strong: "strong",
+    ul: "ul",
+    ..._provideComponents(),
+    ...props.components
+  }, {Image, Tweet} = _components;
+  if (!Image) _missingMdxReference("Image", true);
+  if (!Tweet) _missingMdxReference("Tweet", true);
+  return _jsxs(_Fragment, {
+    children: [_jsx(Image, {
+      src: "/static/images/build-your-own-covid-leads-portal/covid.png"
+    }), "\n", _jsxs(_components.p, {
+      children: ["Recently, me and my team developed a Covid Resouces and verified Leads portal ", _jsx(_components.a, {
+        href: "https://covidrescue.co.in/",
+        children: "covidrescue.co.in"
+      }), " which helped thousands of people around India find Beds, Remdesivir, Oxygen Cylinders, Food and more."]
+    }), "\n", _jsxs(_components.p, {
+      children: ["Along with the resources and leads, we helped people with finding ", _jsx(_components.code, {
+        children: "Vaccination slots"
+      }), " around their areas. To solve this problem, we came up a notification system where in a person can enter their email, select Age criteria and submit to get a notification over their mail whenever a slot is available."]
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: ["Complete source code: ", _jsx(_components.a, {
+          href: "https://github.com/placeholdertech/covidrescue.co.in",
+          children: "Source Code"
+        })]
+      }), "\n", _jsxs(_components.li, {
+        children: ["Website: ", _jsx(_components.a, {
+          href: "http://covidrescue.co.in/",
+          children: "covidrescue.co.in"
+        })]
+      }), "\n", _jsxs(_components.li, {
+        children: ["Vaccine Notifier: ", _jsx(_components.a, {
+          href: "https://covidrescue.co.in/vaccine",
+          children: "Notifications"
+        })]
+      }), "\n"]
+    }), "\n", _jsxs(_components.blockquote, {
+      children: ["\n", _jsx(_components.p, {
+        children: "In the month of May, 452,028 tweets were pulled and we are still counting."
+      }), "\n"]
+    }), "\n", _jsx(Image, {
+      src: "/static/images/build-your-own-covid-leads-portal/tweets-pulled.png"
+    }), "\n", _jsx(_components.p, {
+      children: "There were various challenges faced by us during the development of this portal. From fetching the tweets to filter them, From hosting it on Vercel to hosting it on an EC2 instance. I'm here to share my learnings with you so that you can start implementing your own versions of it and help the people who need it the most."
+    }), "\n", _jsx(_components.h2, {
+      children: "Overview and Tech Stack"
+    }), "\n", _jsxs(_components.p, {
+      children: ["There were mainly ", _jsx(_components.strong, {
+        children: "Two Approaches"
+      }), " to this portal, ", _jsx(_components.strong, {
+        children: "JAMStack"
+      }), " and ", _jsx(_components.strong, {
+        children: "MERN Stack"
+      }), ". But finally we went on with Database as ", _jsx(_components.strong, {
+        children: "MySQL"
+      }), " and ditched ", _jsx(_components.strong, {
+        children: "firebase"
+      }), " because why not."]
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: [_jsx(_components.a, {
+          href: "https://nextjs.org/",
+          children: "Next.js"
+        }), " for frontend and serverless APIs."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.a, {
+          href: "https://tailwindcss.com/",
+          children: "Tailwindcss"
+        }), " for easy styling."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.a, {
+          href: "https://aws.amazon.com/",
+          children: "Amazon EC2 Instance"
+        }), " for hosting Next.js application."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.a, {
+          href: "https://nodejs.org/",
+          children: "Node.js"
+        }), " for back-end and running our ", _jsx(_components.strong, {
+          children: "cron-job"
+        }), " on the server."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.a, {
+          href: "https://developer.twitter.com/",
+          children: "Twitter API"
+        }), " for Fetching tweets from Twitter."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.a, {
+          href: "https://apisetu.gov.in/",
+          children: "Cowin API"
+        }), " for fetching notification slots and vaccination notification."]
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["Fetching data from ", _jsx(_components.strong, {
+        children: "Twitter"
+      }), " using their API is pretty easy, thanks to their ", _jsx(_components.a, {
+        href: "https://developer.twitter.com/",
+        children: "developer documentation"
+      }), ". The tweets look something like this:"]
+    }), "\n", _jsx(Tweet, {}), "\n", _jsxs(_components.p, {
+      children: ["The ", _jsx(_components.strong, {
+        children: "Flow"
+      }), " of the application looks something like this:"]
+    }), "\n", _jsxs(_components.ol, {
+      children: ["\n", _jsxs(_components.li, {
+        children: ["User lands on the homepage. By default ", _jsx(_components.code, {
+          children: "Delhi"
+        }), " city is selected. All the resources and leads will be shown for Delhi."]
+      }), "\n", _jsxs(_components.li, {
+        children: ["The Twitter API is called to show the first 10 results using their ", _jsx(_components.code, {
+          children: "recent"
+        }), " and ", _jsx(_components.code, {
+          children: "filter"
+        }), " API. Refer documentation for more info"]
+      }), "\n"]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-Javascript",
+        children: "export const prepareQuery = (city, resource, preference) => {\n  city = city.toLowerCase();\n  if (resource)\n    resource = resource.toLowerCase();\n\n  if (preference === 'get') {\n    if (resource)\n      return `covid available ${resource} ${city} (${escapeTermsForAvailable.join(\" \")}) -is:retweet -is:reply -is:quote`;\n    else {\n      return `covid available ${city} (${resources.join(\" OR \")}) (${escapeTermsForAvailable.join(\" \")}) -is:retweet -is:reply -is:quote`;\n    }\n  }\n  if (preference === 'give') {\n\n    if (resource) {\n      return `covid need ${resource} ${city} \"donor\" -is:retweet -is:reply -is:quote`;\n    } else {\n      return `covid need ${city} (${resources.join(\" OR \")})  \"donor\" -is:retweet -is:reply -is:quote`;\n    }\n\n  }\n}\n"
+      })
+    }), "\n", _jsxs(_components.ol, {
+      start: "3",
+      children: ["\n", _jsxs(_components.li, {
+        children: ["Prepare the query with Escape the terms which are not necessary for a ", _jsx(_components.code, {
+          children: "receiver"
+        }), " and concentrate on terms like ", _jsx(_components.code, {
+          children: "available, availability, verified"
+        }), " etc."]
+      }), "\n", _jsxs(_components.li, {
+        children: ["Fire off the Twitter API to get 10 results. We fetch only 10 at a time because Twitter only gives you ", _jsx(_components.strong, {
+          children: "500,000 API calls per month"
+        }), " which can exhaust really quickly. To make the API and the website efficient, we query for the first 10 results. When the user clicks on ", _jsx(_components.code, {
+          children: "Load More"
+        }), ", we again call the API with the Next 10 results."]
+      }), "\n"]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-Javascript",
+        children: "export const getTweetsBasedOnCrieteria = async (city, resource, preference, nextToken=null) => {\n    ...\n    ...\n    ...\n    if (resource)\n    queryString = prepareQuery(city, resource, preference);\n    else\n        queryString = prepareQuery(city, null, preference);\n\n    // if nextToken is available need to fetch next page records\n    // Otherwise fetch first page records\n    if (nextToken) {\n        nextToken = '&next_token=' + nextToken\n        preparedUrl = `https://api.twitter.com/2/tweets/search/recent?query=${queryString}&${queryParams}${nextToken}`;\n\n    } else {\n        preparedUrl = `https://api.twitter.com/2/tweets/search/recent?query=${queryString}&${queryParams}`;\n    }\n    ...\n    ...\n    ...\n"
+      })
+    }), "\n", _jsxs(_components.ol, {
+      start: "5",
+      children: ["\n", _jsxs(_components.li, {
+        children: ["After preparing the query with the required parameters, we hit the ", _jsx(_components.code, {
+          children: "/api/twitter"
+        }), " Serverless API provided by Next.js (Love this feature) and call the Twitter API. Results are fetched and displayed based on the parameters specified by the user."]
+      }), "\n"]
+    }), "\n", _jsx(_components.h2, {
+      children: "Getting the Twitter API"
+    }), "\n", _jsx(Image, {
+      src: "/static/images/build-your-own-covid-leads-portal/twitter-developer.png"
+    }), "\n", _jsx(_components.p, {
+      children: "Follow these steps to sign up for the Twitter API."
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: ["Head over to ", _jsx(_components.a, {
+          href: "https://developer.twitter.com/en/",
+          children: "Twitter for Developers"
+        }), " and sign up for an account."]
+      }), "\n", _jsx(_components.li, {
+        children: "Signup for an API key."
+      }), "\n", _jsx(_components.li, {
+        children: "You'll receive a set of Question as to why do you want to user twitter, Answer the questions appropriately according to your use case."
+      }), "\n", _jsxs(_components.li, {
+        children: ["Sign up for a ", _jsx(_components.code, {
+          children: "Standard Project"
+        }), "."]
+      }), "\n", _jsx(_components.li, {
+        children: "Within 1 day, you'll receive access to the developers portal over your mail."
+      }), "\n", _jsxs(_components.li, {
+        children: ["Go to the portal, and click on ", _jsx(_components.code, {
+          children: "Generate API Keys"
+        })]
+      }), "\n", _jsxs(_components.li, {
+        children: ["You'll reveive ", _jsx(_components.code, {
+          children: "Twitter API Key"
+        }), ", ", _jsx(_components.code, {
+          children: "Twitter API Secret"
+        }), " , ", _jsx(_components.code, {
+          children: "Twitter Bearer Token"
+        }), ", ", _jsx(_components.code, {
+          children: "Twitter Access Token"
+        }), " and ", _jsx(_components.code, {
+          children: "Twitter Access Secret"
+        }), "."]
+      }), "\n", _jsxs(_components.li, {
+        children: ["For us, the most important one is the ", _jsx(_components.code, {
+          children: "Twitter Bearer Token"
+        }), ". Feed it in the .env.local file in your local directory."]
+      }), "\n", _jsxs(_components.li, {
+        children: ["Example of an env file can be found on the ", _jsx(_components.a, {
+          href: "https://github.com/PlaceholderTech/covidrescue.co.in/blob/master/.env.example",
+          children: "GitHub Repo"
+        })]
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["Once the ", _jsx(_components.strong, {
+        children: "Twitter API"
+      }), " credentials are available, you can directly add the variables in your ", _jsx(_components.code, {
+        children: ".env.local"
+      }), " file and run the application locally."]
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.strong, {
+        children: "Note:"
+      }), " To run it on ", _jsx(_components.code, {
+        children: "Vercel"
+      }), ", you'll need to enter environment variables on their portal."]
+    }), "\n", _jsx(_components.h2, {
+      children: "Vaccination notification page - Cron Job"
+    }), "\n", _jsx(Image, {
+      src: "/static/images/build-your-own-covid-leads-portal/notification.png"
+    }), "\n", _jsxs(_components.p, {
+      children: ["This page was the ", _jsx(_components.strong, {
+        children: "hardest to build"
+      }), " not because of the code, but because of the ", _jsx(_components.strong, {
+        children: "Cowin API limits"
+      }), " and ", _jsx(_components.strong, {
+        children: "Cowin Portal Accessibility issues"
+      }), ". Let's see how we solved this problem."]
+    }), "\n", _jsx(_components.p, {
+      children: "The flow is simple:"
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: ["The user lands on the ", _jsx(_components.code, {
+          children: "/vaccine"
+        }), " page, They have to enter either the ", _jsx(_components.code, {
+          children: "Pincode"
+        }), " or their ", _jsx(_components.code, {
+          children: "District"
+        }), " for which they want to book notification slots."]
+      }), "\n", _jsxs(_components.li, {
+        children: ["Once the user selects any of the ", _jsx(_components.strong, {
+          children: "Two criterias"
+        }), ", Cowin API is called with the respective parameters."]
+      }), "\n", _jsx(_components.li, {
+        children: "Once they pick a pincode for notification registeration, A user is registered in MySQL database (With their email, preference and pincode)."
+      }), "\n", _jsxs(_components.li, {
+        children: ["A server-side ", _jsx(_components.strong, {
+          children: "cron-job"
+        }), " runs every 1 minute which polls the ", _jsx(_components.code, {
+          children: "Cowin API"
+        }), " for slots availability."]
+      }), "\n", _jsxs(_components.li, {
+        children: ["If a slot is available, an ", _jsx(_components.strong, {
+          children: "Email"
+        }), " is sent to the user and their email is removed from the database. It is only a once-off service. The user has to register again if they want to get the notifications again."]
+      }), "\n"]
+    }), "\n", _jsx(_components.pre, {
+      children: _jsx(_components.code, {
+        className: "language-Javascript",
+        children: "// Importing required packages\nconst cron = require(\"node-cron\");\nconst express = require(\"express\");\nconst fs = require(\"fs\");\nconst axios = require(\"axios\");\n\napp = express();\n\n// Setting a cron job\ncron.schedule(\"* * * * *\", async function() {\n\n    // Data to write on file\n    let data = await axios.get('https://covidrescue.co.in/api/check-send-notification');\n\n    console.log(data.status.toString(), \" \", JSON.stringify(data.data))\n});\n\napp.listen(3001);\n"
+      })
+    }), "\n", _jsxs(_components.p, {
+      children: ["The ", _jsx(_components.code, {
+        children: "check-send-notification"
+      }), " is our own serverless API in Next.js, which checks if the slots are available, ", _jsx(_components.strong, {
+        children: "Sending of the emails"
+      }), " are determined by this very API only. The purpose of Cron job is to poll this API every 1 minute."]
+    }), "\n", _jsx(_components.h2, {
+      children: "Statewise Reports"
+    }), "\n", _jsx(Image, {
+      src: "/static/images/build-your-own-covid-leads-portal/statewise.png"
+    }), "\n", _jsxs(_components.p, {
+      children: ["The ", _jsx(_components.strong, {
+        children: "Statewise distribution"
+      }), " page contains a ", _jsx(_components.strong, {
+        children: "MAP"
+      }), " which shows details of all the states in India. Stats are displayed on the right side with ", _jsx(_components.code, {
+        children: "%increase and %decrease in numbers"
+      })]
+    }), "\n", _jsx(Image, {
+      src: "/static/images/build-your-own-covid-leads-portal/table.png"
+    }), "\n", _jsxs(_components.p, {
+      children: [_jsx(_components.strong, {
+        children: "A Table"
+      }), " shows the data for each state with respective parameters like ", _jsx(_components.code, {
+        children: "Active number of cases"
+      }), ", ", _jsx(_components.code, {
+        children: "Total recoveries"
+      }), " etc."]
+    }), "\n", _jsx(_components.h2, {
+      children: "Hosting - AWS versus Vercel"
+    }), "\n", _jsx(Image, {
+      src: "/static/images/build-your-own-covid-leads-portal/compare.png"
+    }), "\n", _jsxs(_components.p, {
+      children: ["Initially, ", _jsx(_components.a, {
+        href: "https://covidrescue.co.in/",
+        children: "covidrescue.co.in"
+      }), " was hosted on ", _jsx(_components.a, {
+        href: "https://vercel.com/",
+        children: "Vercel"
+      }), " and I personally love Vercel. Almost all of my projects are hosted on Vercel including ", _jsx(_components.a, {
+        href: "https://manuarora.in/",
+        children: "manuarora.in"
+      }), " But there were a few issues:"]
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: ["**Issue # 1: ** The Cowin API is ", _jsx(_components.strong, {
+          children: "NOT ACCESSIBLE"
+        }), " outside India. Therefore we needed more control on the region of our hosting platform. Since we were using the free Hobby account of vercel, we had no choice."]
+      }), "\n", _jsx(_components.li, {
+        children: "**Issue # 2: ** Image optimizations. The portal has Images all over it and Vercel does Image optimizations on the Go. Since there were a lot of images, we quickly exhausted our quota of Image optimization and got a warning from Vercel. Again, we have no choice."
+      }), "\n", _jsxs(_components.li, {
+        children: ["**Issue # 3: ** Running the Cron-job. There was no way for us to run the cron job on vercel. One of the option was ", _jsx(_components.strong, {
+          children: "GitHub Actions"
+        }), " but we decided to go for a dedicated server instead.\nTo solve this problem, we migrated from ", _jsx(_components.a, {
+          href: "https://vercel.com",
+          children: "Vercel"
+        }), " to ", _jsx(_components.a, {
+          href: "https://aws.amazon.com",
+          children: "AWS"
+        })]
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["The application is currently hosted on a Small instance of EC2. We are running ", _jsx(_components.strong, {
+        children: "MySQL, Next.js and the Cron job"
+      }), " in one instance. (We could improve on this one, but for now it is fine I think)."]
+    }), "\n", _jsx(_components.h2, {
+      children: "Conclusion"
+    }), "\n", _jsxs(_components.p, {
+      children: ["It was an amazing experience building this application from scratch ", _jsx(_components.strong, {
+        children: "within 4 days"
+      }), " (Yes, the MVP was live in 2 days, completely deployed in 4 days)."]
+    }), "\n", _jsx(_components.p, {
+      children: "We learnt a lot of things on the go, like"
+    }), "\n", _jsxs(_components.ul, {
+      children: ["\n", _jsxs(_components.li, {
+        children: [_jsx(_components.strong, {
+          children: "Managing our own server"
+        }), " and making sure it is up all the time."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.strong, {
+          children: "Writing cron jobs"
+        }), " to make sure our users get the notificaitons."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.strong, {
+          children: "Optimizing API Calls"
+        }), " to make sure we don't exhaust our limits and still serve the purpuse."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.strong, {
+          children: "Continuous Integration, Continuous Deployment"
+        }), " so that we could improve every minute, hour and day."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.strong, {
+          children: "Rapid Styling"
+        }), " with tailwind CSS so that we don't have to touch the mighty css files again."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.strong, {
+          children: "Simple and minimal design"
+        }), " so that our users don't get confused and get what they need ASAP."]
+      }), "\n", _jsxs(_components.li, {
+        children: [_jsx(_components.strong, {
+          children: "No revenue generated, No ADS run, No sponsorships"
+        }), " because we wanted to HELP and HELP ONLY and didn't want to confuse the users with ads."]
+      }), "\n"]
+    }), "\n", _jsxs(_components.p, {
+      children: ["If you liked it, Give it a ⭐️ on ", _jsx(_components.a, {
+        href: "https://github.com/placeholdertech/covidrescue.co.in",
+        children: "GitHub"
+      }), " and help amplify this website."]
+    })]
+  });
+}
+function MDXContent(props = {}) {
+  const {wrapper: MDXLayout} = {
+    ..._provideComponents(),
+    ...props.components
+  };
+  return MDXLayout ? _jsx(MDXLayout, {
+    ...props,
+    children: _jsx(_createMdxContent, {
+      ...props
+    })
+  }) : _createMdxContent(props);
+}
+return {
+  default: MDXContent
+};
+function _missingMdxReference(id, component) {
+  throw new Error("Expected " + (component ? "component" : "object") + " `" + id + "` to be defined: you likely forgot to import, pass, or provide it.");
+}
+8:["$","$L11",null,{"mdxSource":{"compiledSource":"$12","frontmatter":{},"scope":{}},"frontMatter":{"wordCount":1517,"readingTime":{"text":"8 min read","minutes":7.575,"time":454500,"words":1515},"slug":"build-your-own-covid-leads-portal","title":"Build your own Covid Resource and leads portal with the Twitter API and Next.js","publishedAt":"2020-05-25","summary":"Create your own verified leads portal with Next.js and Twitter API from start to finish for $0, Deploy it on AWS and serve the needy.","image":"/static/images/build-your-own-covid-leads-portal/covid.png"}}]
+d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+13:I[27201,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"IconMark"]
+b:null
+f:[["$","title","0",{"children":"Build your own Covid Resource and leads portal with the Twitter API and Next.js – David Jason"}],["$","meta","1",{"name":"description","content":"Create your own verified leads portal with Next.js and Twitter API from start to finish for $0, Deploy it on AWS and serve the needy."}],["$","link","2",{"rel":"canonical","href":"https://davidjason1820.github.io/blog/build-your-own-covid-leads-portal/"}],["$","meta","3",{"property":"og:title","content":"Build your own Covid Resource and leads portal with the Twitter API and Next.js"}],["$","meta","4",{"property":"og:description","content":"Create your own verified leads portal with Next.js and Twitter API from start to finish for $0, Deploy it on AWS and serve the needy."}],["$","meta","5",{"property":"og:url","content":"https://manuarora.in/blog/build-your-own-covid-leads-portal"}],["$","meta","6",{"property":"og:image","content":"https://manuarora.in/static/images/build-your-own-covid-leads-portal/covid.png"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Build your own Covid Resource and leads portal with the Twitter API and Next.js"}],["$","meta","10",{"name":"twitter:description","content":"Create your own verified leads portal with Next.js and Twitter API from start to finish for $0, Deploy it on AWS and serve the needy."}],["$","meta","11",{"name":"twitter:image","content":"https://manuarora.in/static/images/build-your-own-covid-leads-portal/covid.png"}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.cb52c2ca.ico","sizes":"64x64","type":"image/x-icon"}],["$","$L13","13",{}]]
