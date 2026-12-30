@@ -4,14 +4,16 @@ export const Header = () => {
   return (
     <div>
       <p className="text-foreground pt-4 text-base">
-        I build practical AI automations for founders and small teams.
+        I help you put AI and automation to work in your business, and share
+        what I build and learn on X.
       </p>
       <p className="text-foreground pt-4 text-base">
-        I help simplify lead follow-up, customer support, and repetitive work
-        with automation and AI tools.
+        I write about AI, automation, and simple ways to make repetitive work
+        easier on Substack.
       </p>
       <p className="text-foreground pt-4 text-base">
-        I share what I build, what I learn, and the tools I use along the way.
+        Since 2022, I’ve worked across digital skills, marketing, and
+        business—helping people turn ideas into useful work.
       </p>
     </div>
   );

@@ -8,7 +8,7 @@ import { LinkPreview } from "@/components/link-preview";
 export const metadata: Metadata = {
   title: "Tweets - David Jason",
   description:
-    "What I’m building and learning about AI, automation, and business.",
+    "I share ideas on AI, automation, business, and what I’m learning as I build.",
   alternates: {
     canonical: "/tweets",
   },
@@ -18,11 +18,10 @@ export default function TweetsPage() {
   return (
     <div className="w-full px-4 py-6 sm:px-6 lg:px-8 xl:px-10">
       <Container>
-        <Subheading>WHAT I’M BUILDING AND LEARNING</Subheading>
+        <Subheading>What I’m building and learning</Subheading>
         <p className="text-foreground pt-4 text-base text-balance">
-          I share notes on AI tools, automation experiments, and workflows I’m
-          building. Follow along as I explore practical ways to simplify
-          everyday work.
+          I share ideas on AI, automation, business, and what I’m learning as I
+          build.
         </p>
       </Container>
 

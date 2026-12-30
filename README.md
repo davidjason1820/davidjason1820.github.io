@@ -8,6 +8,7 @@ My personal website and blog. Built with Next.js, Tailwind CSS v4, and MDX.
 - `app/tweets` - Curated [tweets](https://manuarora.in/tweets)
 - `app/inspiration` - Design [inspiration](https://manuarora.in/inspiration)
 - `app/free-audit` - Free Audit page (`/free-audit`)
+- `app/resources` - Editable Resources categories (`/resources`)
 - `components/*` - Reusable UI components
 
 ## Getting Started

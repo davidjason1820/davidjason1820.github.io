@@ -264,7 +264,7 @@ export default async function InspirationPage() {
   const featuredItems: InspirationItem[] = [
     {
       title: "n8n",
-      description: "n8n was the first tool I used to build an automation.",
+      description: "The first tool I used to build an automation.",
       href: "https://learn.n8n.io/",
       src: <N8nMark className="size-5 text-rose-500" />,
     },

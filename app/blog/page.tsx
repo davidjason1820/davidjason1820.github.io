@@ -8,7 +8,8 @@ import { LinkPreview } from "@/components/link-preview";
 
 export const metadata: Metadata = {
   title: "Blog - David Jason",
-  description: "AI, automation, and lessons I’m learning along the way.",
+  description:
+    "I write about AI, automation, business, and lessons I’m learning along the way on Substack.",
   alternates: {
     canonical: "/blog",
   },

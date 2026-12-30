@@ -38,8 +38,7 @@ export const WorkWithMe = () => {
   const work: WorkItem[] = [
     {
       title: "Consultation",
-      description:
-        "We can talk through a repetitive process and identify a practical way to improve it.",
+      description: "Talk about your workflow problem.",
       type: "link",
       href: "https://calendly.com/davidjason1820/free-quotes",
       boxClassName:
@@ -50,8 +49,7 @@ export const WorkWithMe = () => {
     },
     {
       title: "Hire me and my team",
-      description:
-        "I plan and build AI-powered workflows for lead follow-up, customer support, and routine operations.",
+      description: "Build something useful with me.",
       type: "link",
       href: "mailto:davidjason1820@gmail.com?subject=Hire%20David%20and%20his%20team",
       boxClassName:
@@ -61,9 +59,8 @@ export const WorkWithMe = () => {
       ),
     },
     {
-      title: "Free workflow audit",
-      description:
-        "Send me a repetitive process or workflow you want to improve. I’ll review it and share practical automation opportunities and a sensible first step.",
+      title: "Get a free audit",
+      description: "Get a free, practical review of your daily workflows.",
       type: "copyEmail",
       email: "davidjason1820@gmail.com",
       boxClassName:
