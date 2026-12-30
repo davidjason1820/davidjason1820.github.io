@@ -20,7 +20,6 @@ const links = [
   { title: "Inspiration", href: "/inspiration" },
   { title: "Blog", href: "/blog" },
   { title: "Free Audit", href: "/free-audit" },
-  { title: "Resources", href: "/resources" },
 ];
 
 export const Navbar = () => {
