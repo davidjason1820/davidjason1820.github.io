@@ -141,7 +141,7 @@
 - Website heavily inspired by
 - Manu Arora
 
-### `/sponsor`
+### `/free-audit`
 
 - Free Audit - David Jason – David Jason
 - David Jason
