@@ -270,14 +270,13 @@ export default async function InspirationPage() {
     },
     {
       title: "Canva",
-      description: "My first logo: Canva is where I made my first logo.",
+      description: "Canva is where I made my first logo.",
       href: "https://www.canva.com/",
       src: siteIcon("canva.com", "Canva"),
     },
     {
       title: "Fiverr",
-      description:
-        "My first $20 online: Fiverr was where I earned my first $20 online.",
+      description: "Fiverr was where I earned my first $20 online.",
       href: "https://www.fiverr.com/",
       src: siteIcon("fiverr.com", "Fiverr"),
     },
@@ -319,8 +318,7 @@ export default async function InspirationPage() {
     },
     {
       title: "GetResponse",
-      description:
-        "My first CRM: GetResponse was the first CRM platform I used.",
+      description: "GetResponse was the first CRM platform I used.",
       href: "https://www.getresponse.com/",
       src: siteIcon("getresponse.com", "GetResponse"),
     },

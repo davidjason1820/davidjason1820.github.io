@@ -20,11 +20,12 @@ export const metadata: Metadata = {
     default: "David Jason - Dynamic",
     template: "%s – David Jason",
   },
-  description: "I build practical AI automations for founders and small teams.",
+  description:
+    "I help you put AI and automation to work in your business, and share what I build and learn on X.",
   openGraph: {
     title: "David Jason - Dynamic",
     description:
-      "I build practical AI automations for founders and small teams.",
+      "I help you put AI and automation to work in your business, and share what I build and learn on X.",
     url: siteUrl,
     siteName: "David Jason",
     locale: "en_US",
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "David Jason - Dynamic",
     description:
-      "I build practical AI automations for founders and small teams.",
+      "I help you put AI and automation to work in your business, and share what I build and learn on X.",
   },
 };
 
