@@ -12,7 +12,7 @@ import { Settings } from "@/components/settings";
 const analyticsDomain = process.env.NEXT_PUBLIC_ANALYTICS_DOMAIN;
 const analyticsScriptUrl = process.env.NEXT_PUBLIC_ANALYTICS_SCRIPT_URL;
 
-const siteUrl = "https://davidjason1820.github.io";
+const siteUrl = "https://davidjason.is-a.dev";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

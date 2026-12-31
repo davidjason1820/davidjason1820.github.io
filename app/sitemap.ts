@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 export const dynamic = "force-static";
 import { getAllFilesFrontMatter } from "@/lib/mdx";
 
-const SITE_URL = "https://davidjason1820.github.io";
+const SITE_URL = "https://davidjason.is-a.dev";
 
 type BlogFrontMatter = {
   slug: string;
